@@ -1,0 +1,5056 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -667331979, guid: dbe2c523d56dc0603989062641510003, type: 3}
+  m_Name: ja SDF2
+  m_EditorClassIdentifier:
+  hashCode: 708408776
+  material: {fileID: 2100000, guid: 66147f87c77de044bb6ea4262bd2916a, type: 2}
+  materialHashCode: -375197117
+  fontAssetType: 1
+  m_fontInfo:
+    Name: AppliMincho
+    PointSize: 36
+    Scale: 1
+    CharacterCount: 552
+    LineHeight: 36
+    Baseline: 0
+    Ascender: 31.6875
+    CapHeight: 26.4375
+    Descender: -4.375
+    CenterLine: 0
+    SuperscriptOffset: 31.6875
+    SubscriptOffset: -3.6000001
+    SubSize: 0.5
+    Underline: -3.6000001
+    UnderlineThickness: 1.8000001
+    strikethrough: 9.931818
+    strikethroughThickness: 1.8000001
+    TabWidth: 120
+    Padding: 5
+    AtlasWidth: 1024
+    AtlasHeight: 1024
+  atlas: {fileID: 2800000, guid: 30000c60da3526a41b892a373d553b98, type: 3}
+  m_glyphInfoList:
+  - id: 10
+    x: 6
+    y: 1029
+    width: 0
+    height: 0
+    xOffset: 0
+    yOffset: 0
+    xAdvance: 12
+    scale: 1
+  - id: 13
+    x: 6
+    y: 1029
+    width: 0
+    height: 0
+    xOffset: 0
+    yOffset: 0
+    xAdvance: 12
+    scale: 1
+  - id: 32
+    x: 6
+    y: 1029
+    width: 12
+    height: 36.0625
+    xOffset: 0
+    yOffset: 31.6875
+    xAdvance: 12
+    scale: 1
+  - id: 45
+    x: 1008
+    y: 815
+    width: 9.1875
+    height: 2.25
+    xOffset: 1.4375
+    yOffset: 10.875
+    xAdvance: 12.125
+    scale: 1
+  - id: 46
+    x: 1010
+    y: 876
+    width: 4.5
+    height: 4.6875
+    xOffset: 3.5625
+    yOffset: 4
+    xAdvance: 11.6875
+    scale: 1
+  - id: 48
+    x: 846
+    y: 10
+    width: 15.9375
+    height: 27.625
+    xOffset: 1.6875
+    yOffset: 26.9375
+    xAdvance: 19.3125
+    scale: 1
+  - id: 49
+    x: 900
+    y: 11
+    width: 14.1875
+    height: 27
+    xOffset: 2.875
+    yOffset: 26.75
+    xAdvance: 19.3125
+    scale: 1
+  - id: 50
+    x: 803
+    y: 64
+    width: 15.9375
+    height: 27.1875
+    xOffset: 1.6875
+    yOffset: 27
+    xAdvance: 19.3125
+    scale: 1
+  - id: 51
+    x: 792
+    y: 17
+    width: 15.8125
+    height: 27.6875
+    xOffset: 1.625
+    yOffset: 27
+    xAdvance: 19.3125
+    scale: 1
+  - id: 52
+    x: 830
+    y: 87
+    width: 17.8125
+    height: 27
+    xOffset: 1
+    yOffset: 26.75
+    xAdvance: 19.3125
+    scale: 1
+  - id: 53
+    x: 764
+    y: 11
+    width: 16.1875
+    height: 27.125
+    xOffset: 1.375
+    yOffset: 26.4375
+    xAdvance: 19.3125
+    scale: 1
+  - id: 55
+    x: 873
+    y: 11
+    width: 15.6875
+    height: 26.625
+    xOffset: 1.75
+    yOffset: 26.4375
+    xAdvance: 19.3125
+    scale: 1
+  - id: 56
+    x: 819
+    y: 25
+    width: 15.8125
+    height: 27.6875
+    xOffset: 1.6875
+    yOffset: 27
+    xAdvance: 19.3125
+    scale: 1
+  - id: 57
+    x: 775
+    y: 56
+    width: 16.0625
+    height: 27.6875
+    xOffset: 1.3125
+    yOffset: 27
+    xAdvance: 19.3125
+    scale: 1
+  - id: 58
+    x: 198
+    y: 8
+    width: 4.5
+    height: 19.8125
+    xOffset: 3.5625
+    yOffset: 19.1875
+    xAdvance: 11.6875
+    scale: 1
+  - id: 68
+    x: 862
+    y: 95
+    width: 23.8125
+    height: 26.625
+    xOffset: 1.8125
+    yOffset: 26.4375
+    xAdvance: 27.5625
+    scale: 1
+  - id: 72
+    x: 670
+    y: 167
+    width: 27.125
+    height: 26.625
+    xOffset: 1.8125
+    yOffset: 26.4375
+    xAdvance: 30.75
+    scale: 1
+  - id: 8230
+    x: 928
+    y: 232
+    width: 28.125
+    height: 4.375
+    xOffset: 3.875
+    yOffset: 15.9375
+    xAdvance: 36
+    scale: 1
+  - id: 9472
+    x: 742
+    y: 939
+    width: 33.9375
+    height: 33.25
+    xOffset: 1.0625
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 12288
+    x: 6
+    y: 1029
+    width: 0
+    height: 0
+    xOffset: 0
+    yOffset: 0
+    xAdvance: 36
+    scale: 1
+  - id: 12289
+    x: 1008
+    y: 829
+    width: 9.0625
+    height: 9.3125
+    xOffset: 1.3125
+    yOffset: 6.3125
+    xAdvance: 36
+    scale: 1
+  - id: 12290
+    x: 1007
+    y: 653
+    width: 10.25
+    height: 10.4375
+    xOffset: 1.4375
+    yOffset: 7.375
+    xAdvance: 36
+    scale: 1
+  - id: 12293
+    x: 740
+    y: 50
+    width: 23.75
+    height: 26.625
+    xOffset: 4.8125
+    yOffset: 25.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12300
+    x: 1006
+    y: 595
+    width: 11.0625
+    height: 23.9375
+    xOffset: 23.5625
+    yOffset: 30.5625
+    xAdvance: 36
+    scale: 1
+  - id: 12301
+    x: 1006
+    y: 560
+    width: 11.0625
+    height: 23.9375
+    xOffset: 1.25
+    yOffset: 20.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12354
+    x: 967
+    y: 157
+    width: 27.5
+    height: 30
+    xOffset: 4.625
+    yOffset: 28.4375
+    xAdvance: 36
+    scale: 1
+  - id: 12356
+    x: 939
+    y: 330
+    width: 29.75
+    height: 23.5625
+    xOffset: 3.0625
+    yOffset: 24.6875
+    xAdvance: 36
+    scale: 1
+  - id: 12358
+    x: 401
+    y: 64
+    width: 19.25
+    height: 31.5625
+    xOffset: 8
+    yOffset: 29.1875
+    xAdvance: 36
+    scale: 1
+  - id: 12360
+    x: 838
+    y: 161
+    width: 27.5
+    height: 30.3125
+    xOffset: 5.125
+    yOffset: 29.125
+    xAdvance: 36
+    scale: 1
+  - id: 12362
+    x: 549
+    y: 240
+    width: 30.625
+    height: 29.25
+    xOffset: 3
+    yOffset: 27.875
+    xAdvance: 36
+    scale: 1
+  - id: 12363
+    x: 420
+    y: 169
+    width: 30.375
+    height: 28.3125
+    xOffset: 3.0625
+    yOffset: 27.5
+    xAdvance: 36
+    scale: 1
+  - id: 12364
+    x: 952
+    y: 410
+    width: 32.1875
+    height: 29.0625
+    xOffset: 2.5
+    yOffset: 28.0625
+    xAdvance: 36
+    scale: 1
+  - id: 12365
+    x: 460
+    y: 113
+    width: 23.6875
+    height: 30.375
+    xOffset: 6.5625
+    yOffset: 28.5625
+    xAdvance: 36
+    scale: 1
+  - id: 12366
+    x: 767
+    y: 291
+    width: 29.125
+    height: 31.8125
+    xOffset: 5.8125
+    yOffset: 29.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12367
+    x: 432
+    y: 64
+    width: 14.25
+    height: 31.125
+    xOffset: 9.875
+    yOffset: 28.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12369
+    x: 922
+    y: 147
+    width: 27.75
+    height: 30
+    xOffset: 5.25
+    yOffset: 27.6875
+    xAdvance: 36
+    scale: 1
+  - id: 12370
+    x: 683
+    y: 328
+    width: 30.75
+    height: 32.875
+    xOffset: 4.8125
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 12371
+    x: 636
+    y: 96
+    width: 22.1875
+    height: 25.3125
+    xOffset: 7.625
+    yOffset: 25.25
+    xAdvance: 36
+    scale: 1
+  - id: 12372
+    x: 458
+    y: 65
+    width: 27
+    height: 30.1875
+    xOffset: 6.75
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 12373
+    x: 554
+    y: 25
+    width: 23.75
+    height: 29.125
+    xOffset: 5.1875
+    yOffset: 27.75
+    xAdvance: 36
+    scale: 1
+  - id: 12374
+    x: 813
+    y: 340
+    width: 30.5625
+    height: 31.9375
+    xOffset: 4.5625
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 12375
+    x: 670
+    y: 50
+    width: 23.9375
+    height: 28.6875
+    xOffset: 7.875
+    yOffset: 27.125
+    xAdvance: 36
+    scale: 1
+  - id: 12376
+    x: 659
+    y: 10
+    width: 23.875
+    height: 28.6875
+    xOffset: 7.3125
+    yOffset: 26.9375
+    xAdvance: 36
+    scale: 1
+  - id: 12377
+    x: 680
+    y: 286
+    width: 30.5
+    height: 30.5
+    xOffset: 3.1875
+    yOffset: 28.125
+    xAdvance: 36
+    scale: 1
+  - id: 12378
+    x: 509
+    y: 396
+    width: 31.125
+    height: 33.25
+    xOffset: 3.125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 12379
+    x: 598
+    y: 459
+    width: 32.625
+    height: 27.9375
+    xOffset: 1.5625
+    yOffset: 27.5
+    xAdvance: 36
+    scale: 1
+  - id: 12380
+    x: 516
+    y: 943
+    width: 34.4375
+    height: 29.3125
+    xOffset: 0.9375
+    yOffset: 28.4375
+    xAdvance: 36
+    scale: 1
+  - id: 12381
+    x: 877
+    y: 133
+    width: 27.5
+    height: 29.4375
+    xOffset: 4.125
+    yOffset: 27.625
+    xAdvance: 36
+    scale: 1
+  - id: 12383
+    x: 591
+    y: 211
+    width: 29.3125
+    height: 29.375
+    xOffset: 2.9375
+    yOffset: 28.1875
+    xAdvance: 36
+    scale: 1
+  - id: 12384
+    x: 554
+    y: 457
+    width: 32.125
+    height: 29.6875
+    xOffset: 2.0625
+    yOffset: 28.0625
+    xAdvance: 36
+    scale: 1
+  - id: 12385
+    x: 479
+    y: 24
+    width: 26.6875
+    height: 29.9375
+    xOffset: 3.375
+    yOffset: 28.3125
+    xAdvance: 36
+    scale: 1
+  - id: 12387
+    x: 532
+    y: 157
+    width: 23.375
+    height: 15.8125
+    xOffset: 5.875
+    yOffset: 16.1875
+    xAdvance: 36
+    scale: 1
+  - id: 12388
+    x: 6
+    y: 7
+    width: 30.3125
+    height: 20.4375
+    xOffset: 2.125
+    yOffset: 22.375
+    xAdvance: 36
+    scale: 1
+  - id: 12389
+    x: 642
+    y: 459
+    width: 32.6875
+    height: 27.625
+    xOffset: 1.9375
+    yOffset: 28.625
+    xAdvance: 36
+    scale: 1
+  - id: 12390
+    x: 982
+    y: 342
+    width: 29.625
+    height: 25.75
+    xOffset: 2.6875
+    yOffset: 25.625
+    xAdvance: 36
+    scale: 1
+  - id: 12391
+    x: 378
+    y: 284
+    width: 31.375
+    height: 25.75
+    xOffset: 1.875
+    yOffset: 25.5
+    xAdvance: 36
+    scale: 1
+  - id: 12392
+    x: 997
+    y: 421
+    width: 20.6875
+    height: 28.5625
+    xOffset: 7.9375
+    yOffset: 27.5
+    xAdvance: 36
+    scale: 1
+  - id: 12393
+    x: 496
+    y: 66
+    width: 27
+    height: 30
+    xOffset: 7.25
+    yOffset: 28.5625
+    xAdvance: 36
+    scale: 1
+  - id: 12394
+    x: 937
+    y: 288
+    width: 28.25
+    height: 30.125
+    xOffset: 3.6875
+    yOffset: 28.4375
+    xAdvance: 36
+    scale: 1
+  - id: 12395
+    x: 709
+    y: 202
+    width: 27.5625
+    height: 27.375
+    xOffset: 5
+    yOffset: 26.375
+    xAdvance: 36
+    scale: 1
+  - id: 12396
+    x: 378
+    y: 122
+    width: 29.625
+    height: 27.875
+    xOffset: 4.125
+    yOffset: 27.9375
+    xAdvance: 36
+    scale: 1
+  - id: 12398
+    x: 888
+    y: 217
+    width: 28.1875
+    height: 25.375
+    xOffset: 3.9375
+    yOffset: 25.125
+    xAdvance: 36
+    scale: 1
+  - id: 12399
+    x: 419
+    y: 129
+    width: 29.3125
+    height: 28.5625
+    xOffset: 4.1875
+    yOffset: 27.1875
+    xAdvance: 36
+    scale: 1
+  - id: 12400
+    x: 378
+    y: 321
+    width: 31.6875
+    height: 31.9375
+    xOffset: 3.8125
+    yOffset: 30.0625
+    xAdvance: 36
+    scale: 1
+  - id: 12402
+    x: 709
+    y: 163
+    width: 27
+    height: 27.5625
+    xOffset: 6.0625
+    yOffset: 26.125
+    xAdvance: 36
+    scale: 1
+  - id: 12403
+    x: 855
+    y: 325
+    width: 29.5625
+    height: 31.6875
+    xOffset: 5.25
+    yOffset: 29.6875
+    xAdvance: 36
+    scale: 1
+  - id: 12406
+    x: 686
+    y: 459
+    width: 32.8125
+    height: 27.5
+    xOffset: 1.5
+    yOffset: 27
+    xAdvance: 36
+    scale: 1
+  - id: 12408
+    x: 214
+    y: 9
+    width: 32.1875
+    height: 18.125
+    xOffset: 1.6875
+    yOffset: 21.5
+    xAdvance: 36
+    scale: 1
+  - id: 12409
+    x: 598
+    y: 425
+    width: 32.1875
+    height: 22.8125
+    xOffset: 1.5
+    yOffset: 25.25
+    xAdvance: 36
+    scale: 1
+  - id: 12411
+    x: 505
+    y: 184
+    width: 29.625
+    height: 29.25
+    xOffset: 4.125
+    yOffset: 27.625
+    xAdvance: 36
+    scale: 1
+  - id: 12412
+    x: 512
+    y: 501
+    width: 32.25
+    height: 32.3125
+    xOffset: 3.25
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 12414
+    x: 566
+    y: 116
+    width: 24.8125
+    height: 29.8125
+    xOffset: 5.4375
+    yOffset: 28.125
+    xAdvance: 36
+    scale: 1
+  - id: 12415
+    x: 592
+    y: 252
+    width: 30.375
+    height: 29.0625
+    xOffset: 3.3125
+    yOffset: 26.75
+    xAdvance: 36
+    scale: 1
+  - id: 12417
+    x: 916
+    y: 107
+    width: 27.875
+    height: 29
+    xOffset: 4.1875
+    yOffset: 27.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12418
+    x: 996
+    y: 379
+    width: 21.8125
+    height: 30.0625
+    xOffset: 7.125
+    yOffset: 28.3125
+    xAdvance: 36
+    scale: 1
+  - id: 12419
+    x: 707
+    y: 88
+    width: 24.3125
+    height: 23.25
+    xOffset: 5.5625
+    yOffset: 20.625
+    xAdvance: 36
+    scale: 1
+  - id: 12420
+    x: 550
+    y: 325
+    width: 31.75
+    height: 30.1875
+    xOffset: 1.6875
+    yOffset: 28.125
+    xAdvance: 36
+    scale: 1
+  - id: 12422
+    x: 848
+    y: 240
+    width: 28.625
+    height: 29.6875
+    xOffset: 4.0625
+    yOffset: 27.375
+    xAdvance: 36
+    scale: 1
+  - id: 12423
+    x: 990
+    y: 49
+    width: 17.8125
+    height: 22.5625
+    xOffset: 9.5
+    yOffset: 20.4375
+    xAdvance: 36
+    scale: 1
+  - id: 12424
+    x: 570
+    y: 66
+    width: 23.125
+    height: 29.3125
+    xOffset: 7.125
+    yOffset: 27.875
+    xAdvance: 36
+    scale: 1
+  - id: 12425
+    x: 602
+    y: 117
+    width: 22.625
+    height: 29.8125
+    xOffset: 7.6875
+    yOffset: 28.125
+    xAdvance: 36
+    scale: 1
+  - id: 12426
+    x: 413
+    y: 21
+    width: 16.375
+    height: 32
+    xOffset: 10.25
+    yOffset: 29.25
+    xAdvance: 36
+    scale: 1
+  - id: 12427
+    x: 729
+    y: 11
+    width: 23.125
+    height: 27.8125
+    xOffset: 6.3125
+    yOffset: 26.75
+    xAdvance: 36
+    scale: 1
+  - id: 12428
+    x: 828
+    y: 633
+    width: 33.5625
+    height: 30.3125
+    xOffset: 2.0625
+    yOffset: 28.4375
+    xAdvance: 36
+    scale: 1
+  - id: 12429
+    x: 708
+    y: 123
+    width: 25.3125
+    height: 28.6875
+    xOffset: 5.0625
+    yOffset: 27.25
+    xAdvance: 36
+    scale: 1
+  - id: 12431
+    x: 722
+    y: 284
+    width: 29.5
+    height: 30.4375
+    xOffset: 3.3125
+    yOffset: 28.5625
+    xAdvance: 36
+    scale: 1
+  - id: 12434
+    x: 441
+    y: 22
+    width: 27
+    height: 30.5625
+    xOffset: 4.875
+    yOffset: 28.5625
+    xAdvance: 36
+    scale: 1
+  - id: 12435
+    x: 548
+    y: 199
+    width: 29.9375
+    height: 29.0625
+    xOffset: 3.5625
+    yOffset: 27.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12450
+    x: 787
+    y: 138
+    width: 26.4375
+    height: 26.9375
+    xOffset: 5.125
+    yOffset: 25.4375
+    xAdvance: 36
+    scale: 1
+  - id: 12451
+    x: 990
+    y: 83
+    width: 17.25
+    height: 22.5625
+    xOffset: 7.4375
+    yOffset: 20.25
+    xAdvance: 36
+    scale: 1
+  - id: 12452
+    x: 603
+    y: 167
+    width: 22.0625
+    height: 29.25
+    xOffset: 4.5625
+    yOffset: 27.625
+    xAdvance: 36
+    scale: 1
+  - id: 12454
+    x: 567
+    y: 158
+    width: 24.875
+    height: 29.8125
+    xOffset: 5.5625
+    yOffset: 27.9375
+    xAdvance: 36
+    scale: 1
+  - id: 12455
+    x: 624
+    y: 10
+    width: 23.5625
+    height: 15.1875
+    xOffset: 6.4375
+    yOffset: 16.5
+    xAdvance: 36
+    scale: 1
+  - id: 12456
+    x: 124
+    y: 8
+    width: 30.5
+    height: 19.1875
+    xOffset: 3
+    yOffset: 22.6875
+    xAdvance: 36
+    scale: 1
+  - id: 12458
+    x: 933
+    y: 248
+    width: 28.5625
+    height: 28.4375
+    xOffset: 3.8125
+    yOffset: 27.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12459
+    x: 529
+    y: 114
+    width: 26
+    height: 29.3125
+    xOffset: 4.1875
+    yOffset: 27.6875
+    xAdvance: 36
+    scale: 1
+  - id: 12461
+    x: 961
+    y: 117
+    width: 27.6875
+    height: 28.9375
+    xOffset: 4.4375
+    yOffset: 27.3125
+    xAdvance: 36
+    scale: 1
+  - id: 12462
+    x: 506
+    y: 225
+    width: 30.5625
+    height: 30
+    xOffset: 3.5625
+    yOffset: 28.1875
+    xAdvance: 36
+    scale: 1
+  - id: 12463
+    x: 534
+    y: 66
+    width: 24.5625
+    height: 29.5625
+    xOffset: 5.375
+    yOffset: 27.875
+    xAdvance: 36
+    scale: 1
+  - id: 12464
+    x: 770
+    y: 334
+    width: 30.9375
+    height: 31.25
+    xOffset: 4.875
+    yOffset: 29
+    xAdvance: 36
+    scale: 1
+  - id: 12466
+    x: 507
+    y: 310
+    width: 31.1875
+    height: 30.75
+    xOffset: 3
+    yOffset: 29.125
+    xAdvance: 36
+    scale: 1
+  - id: 12467
+    x: 300
+    y: 9
+    width: 23.6875
+    height: 18.875
+    xOffset: 5.9375
+    yOffset: 22.0625
+    xAdvance: 36
+    scale: 1
+  - id: 12469
+    x: 463
+    y: 196
+    width: 30.375
+    height: 29.3125
+    xOffset: 2.625
+    yOffset: 27.6875
+    xAdvance: 36
+    scale: 1
+  - id: 12470
+    x: 908
+    y: 418
+    width: 32.5
+    height: 31.5625
+    xOffset: 1.9375
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 12471
+    x: 748
+    y: 171
+    width: 27.125
+    height: 25.5
+    xOffset: 5.25
+    yOffset: 25.625
+    xAdvance: 36
+    scale: 1
+  - id: 12472
+    x: 803
+    y: 212
+    width: 29
+    height: 29.4375
+    xOffset: 4.625
+    yOffset: 28.875
+    xAdvance: 36
+    scale: 1
+  - id: 12473
+    x: 798
+    y: 176
+    width: 28.125
+    height: 24.125
+    xOffset: 3.1875
+    yOffset: 24.75
+    xAdvance: 36
+    scale: 1
+  - id: 12474
+    x: 464
+    y: 281
+    width: 31.0625
+    height: 29.6875
+    xOffset: 2.6875
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 12475
+    x: 843
+    y: 203
+    width: 28.5625
+    height: 26
+    xOffset: 2.5
+    yOffset: 27.125
+    xAdvance: 36
+    scale: 1
+  - id: 12477
+    x: 705
+    y: 50
+    width: 23.875
+    height: 26.9375
+    xOffset: 6.5625
+    yOffset: 25.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12479
+    x: 517
+    y: 25
+    width: 25.25
+    height: 29.8125
+    xOffset: 5.125
+    yOffset: 28.125
+    xAdvance: 36
+    scale: 1
+  - id: 12480
+    x: 421
+    y: 321
+    width: 31.375
+    height: 31.6875
+    xOffset: 4.0625
+    yOffset: 29.25
+    xAdvance: 36
+    scale: 1
+  - id: 12481
+    x: 634
+    y: 244
+    width: 29.25
+    height: 29.8125
+    xOffset: 3.3125
+    yOffset: 27.9375
+    xAdvance: 36
+    scale: 1
+  - id: 12483
+    x: 166
+    y: 8
+    width: 20.3125
+    height: 20
+    xOffset: 7.75
+    yOffset: 18.0625
+    xAdvance: 36
+    scale: 1
+  - id: 12484
+    x: 747
+    y: 134
+    width: 26.0625
+    height: 25.8125
+    xOffset: 4.75
+    yOffset: 24.6875
+    xAdvance: 36
+    scale: 1
+  - id: 12486
+    x: 758
+    y: 208
+    width: 28.375
+    height: 28.5625
+    xOffset: 4.4375
+    yOffset: 26.625
+    xAdvance: 36
+    scale: 1
+  - id: 12488
+    x: 1002
+    y: 500
+    width: 15.8125
+    height: 28.8125
+    xOffset: 11.9375
+    yOffset: 27.3125
+    xAdvance: 36
+    scale: 1
+  - id: 12489
+    x: 605
+    y: 77
+    width: 19.6875
+    height: 28.8125
+    xOffset: 11.4375
+    yOffset: 27.125
+    xAdvance: 36
+    scale: 1
+  - id: 12490
+    x: 462
+    y: 155
+    width: 29.0625
+    height: 29.125
+    xOffset: 4
+    yOffset: 27.25
+    xAdvance: 36
+    scale: 1
+  - id: 12491
+    x: 258
+    y: 9
+    width: 30.0625
+    height: 18.0625
+    xOffset: 3.1875
+    yOffset: 21.875
+    xAdvance: 36
+    scale: 1
+  - id: 12493
+    x: 718
+    y: 241
+    width: 28.625
+    height: 31.625
+    xOffset: 2.8125
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 12494
+    x: 637
+    y: 170
+    width: 21.5625
+    height: 26.125
+    xOffset: 5.5
+    yOffset: 25.5625
+    xAdvance: 36
+    scale: 1
+  - id: 12495
+    x: 814
+    y: 428
+    width: 31.1875
+    height: 16.25
+    xOffset: 2.3125
+    yOffset: 20.625
+    xAdvance: 36
+    scale: 1
+  - id: 12496
+    x: 378
+    y: 250
+    width: 31.8125
+    height: 22.6875
+    xOffset: 1.4375
+    yOffset: 25.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12497
+    x: 421
+    y: 253
+    width: 31.5625
+    height: 22.8125
+    xOffset: 1.4375
+    yOffset: 25.9375
+    xAdvance: 36
+    scale: 1
+  - id: 12498
+    x: 637
+    y: 133
+    width: 21.625
+    height: 25.625
+    xOffset: 7.625
+    yOffset: 26.1875
+    xAdvance: 36
+    scale: 1
+  - id: 12500
+    x: 670
+    y: 205
+    width: 27.5
+    height: 27.9375
+    xOffset: 6.375
+    yOffset: 27.9375
+    xAdvance: 36
+    scale: 1
+  - id: 12501
+    x: 955
+    y: 80
+    width: 23.9375
+    height: 25.375
+    xOffset: 6.6875
+    yOffset: 24.625
+    xAdvance: 36
+    scale: 1
+  - id: 12502
+    x: 635
+    y: 285
+    width: 30.3125
+    height: 30.9375
+    xOffset: 5.4375
+    yOffset: 29.25
+    xAdvance: 36
+    scale: 1
+  - id: 12503
+    x: 856
+    y: 368
+    width: 30.125
+    height: 31.5625
+    xOffset: 5.4375
+    yOffset: 29.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12504
+    x: 335
+    y: 10
+    width: 31.625
+    height: 17.9375
+    xOffset: 1.9375
+    yOffset: 21.3125
+    xAdvance: 36
+    scale: 1
+  - id: 12505
+    x: 771
+    y: 422
+    width: 31.6875
+    height: 22.8125
+    xOffset: 1.75
+    yOffset: 25.25
+    xAdvance: 36
+    scale: 1
+  - id: 12506
+    x: 421
+    y: 287
+    width: 31.6875
+    height: 22.25
+    xOffset: 1.75
+    yOffset: 24.6875
+    xAdvance: 36
+    scale: 1
+  - id: 12508
+    x: 677
+    y: 244
+    width: 29.875
+    height: 30.1875
+    xOffset: 4.0625
+    yOffset: 29
+    xAdvance: 36
+    scale: 1
+  - id: 12509
+    x: 893
+    y: 254
+    width: 28.8125
+    height: 30.4375
+    xOffset: 4.0625
+    yOffset: 29.3125
+    xAdvance: 36
+    scale: 1
+  - id: 12510
+    x: 48
+    y: 7
+    width: 29.4375
+    height: 20.6875
+    xOffset: 2.9375
+    yOffset: 22.0625
+    xAdvance: 36
+    scale: 1
+  - id: 12511
+    x: 846
+    y: 49
+    width: 17
+    height: 26.375
+    xOffset: 8.9375
+    yOffset: 26
+    xAdvance: 36
+    scale: 1
+  - id: 12512
+    x: 632
+    y: 208
+    width: 26.125
+    height: 24.3125
+    xOffset: 4.5625
+    yOffset: 25
+    xAdvance: 36
+    scale: 1
+  - id: 12513
+    x: 745
+    y: 95
+    width: 24.4375
+    height: 27.25
+    xOffset: 3.1875
+    yOffset: 26.75
+    xAdvance: 36
+    scale: 1
+  - id: 12514
+    x: 896
+    y: 296
+    width: 29.5625
+    height: 23.5
+    xOffset: 3.1875
+    yOffset: 24.375
+    xAdvance: 36
+    scale: 1
+  - id: 12515
+    x: 636
+    y: 62
+    width: 22.25
+    height: 22.0625
+    xOffset: 6.875
+    yOffset: 19.9375
+    xAdvance: 36
+    scale: 1
+  - id: 12516
+    x: 977
+    y: 259
+    width: 28.75
+    height: 28.5
+    xOffset: 3.5625
+    yOffset: 27.125
+    xAdvance: 36
+    scale: 1
+  - id: 12517
+    x: 589
+    y: 10
+    width: 23.4375
+    height: 15.25
+    xOffset: 6.4375
+    yOffset: 16.625
+    xAdvance: 36
+    scale: 1
+  - id: 12519
+    x: 503
+    y: 155
+    width: 18
+    height: 17.25
+    xOffset: 9.0625
+    yOffset: 17.4375
+    xAdvance: 36
+    scale: 1
+  - id: 12521
+    x: 694
+    y: 10
+    width: 23.25
+    height: 28.5
+    xOffset: 6.375
+    yOffset: 26.8125
+    xAdvance: 36
+    scale: 1
+  - id: 12522
+    x: 1000
+    y: 117
+    width: 17.5625
+    height: 29
+    xOffset: 8.875
+    yOffset: 26.9375
+    xAdvance: 36
+    scale: 1
+  - id: 12523
+    x: 918
+    y: 640
+    width: 33.375
+    height: 23.6875
+    xOffset: 1.6875
+    yOffset: 24.5625
+    xAdvance: 36
+    scale: 1
+  - id: 12524
+    x: 825
+    y: 125
+    width: 25.5
+    height: 24.0625
+    xOffset: 6.75
+    yOffset: 24.3125
+    xAdvance: 36
+    scale: 1
+  - id: 12525
+    x: 89
+    y: 7
+    width: 23.3125
+    height: 20.8125
+    xOffset: 5.9375
+    yOffset: 22.6875
+    xAdvance: 36
+    scale: 1
+  - id: 12527
+    x: 670
+    y: 90
+    width: 25.25
+    height: 26.5
+    xOffset: 5.5
+    yOffset: 25.5
+    xAdvance: 36
+    scale: 1
+  - id: 12531
+    x: 785
+    y: 103
+    width: 25.625
+    height: 23.875
+    xOffset: 6.625
+    yOffset: 24.625
+    xAdvance: 36
+    scale: 1
+  - id: 12539
+    x: 1011
+    y: 892
+    width: 6.5
+    height: 6.75
+    xOffset: 14.6875
+    yOffset: 17.125
+    xAdvance: 36
+    scale: 1
+  - id: 12540
+    x: 973
+    y: 242
+    width: 28.3125
+    height: 5.25
+    xOffset: 3.5625
+    yOffset: 15.1875
+    xAdvance: 36
+    scale: 1
+  - id: 19968
+    x: 510
+    y: 441
+    width: 32.75
+    height: 4.1875
+    xOffset: 1.75
+    yOffset: 18.375
+    xAdvance: 36
+    scale: 1
+  - id: 19969
+    x: 864
+    y: 456
+    width: 32.625
+    height: 31.3125
+    xOffset: 1.75
+    yOffset: 28.5625
+    xAdvance: 36
+    scale: 1
+  - id: 19975
+    x: 776
+    y: 456
+    width: 32.8125
+    height: 31.0625
+    xOffset: 1.625
+    yOffset: 28.0625
+    xAdvance: 36
+    scale: 1
+  - id: 19978
+    x: 873
+    y: 675
+    width: 33.125
+    height: 31.0625
+    xOffset: 1.4375
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 19979
+    x: 322
+    y: 762
+    width: 33.125
+    height: 32.4375
+    xOffset: 1.4375
+    yOffset: 29.4375
+    xAdvance: 36
+    scale: 1
+  - id: 19981
+    x: 733
+    y: 499
+    width: 32.9375
+    height: 32.25
+    xOffset: 1.1875
+    yOffset: 29.4375
+    xAdvance: 36
+    scale: 1
+  - id: 19982
+    x: 187
+    y: 624
+    width: 33.0625
+    height: 33.1875
+    xOffset: 1.5625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 19990
+    x: 187
+    y: 489
+    width: 33.3125
+    height: 33.125
+    xOffset: 1.4375
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 20006
+    x: 738
+    y: 632
+    width: 33.125
+    height: 31.625
+    xOffset: 1.4375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 20013
+    x: 941
+    y: 365
+    width: 29.4375
+    height: 33.3125
+    xOffset: 3.875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20027
+    x: 648
+    y: 631
+    width: 33.1875
+    height: 31.75
+    xOffset: 1.5
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20102
+    x: 763
+    y: 248
+    width: 28.75
+    height: 31.6875
+    xOffset: 3.9375
+    yOffset: 28.875
+    xAdvance: 36
+    scale: 1
+  - id: 20107
+    x: 52
+    y: 489
+    width: 33.25
+    height: 33.3125
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20114
+    x: 873
+    y: 633
+    width: 33.125
+    height: 30.25
+    xOffset: 1.5
+    yOffset: 29
+    xAdvance: 36
+    scale: 1
+  - id: 20139
+    x: 321
+    y: 84
+    width: 33.3125
+    height: 33.25
+    xOffset: 1.3125
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 20140
+    x: 141
+    y: 39
+    width: 33.125
+    height: 33.4375
+    xOffset: 1.1875
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 20154
+    x: 965
+    y: 850
+    width: 33.375
+    height: 32.375
+    xOffset: 1.4375
+    yOffset: 29.5625
+    xAdvance: 36
+    scale: 1
+  - id: 20170
+    x: 6
+    y: 849
+    width: 34.125
+    height: 33.9375
+    xOffset: 0.9375
+    yOffset: 30.9375
+    xAdvance: 36
+    scale: 1
+  - id: 20181
+    x: 232
+    y: 444
+    width: 33.375
+    height: 33.125
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20184
+    x: 52
+    y: 354
+    width: 33.5625
+    height: 33.1875
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20195
+    x: 277
+    y: 354
+    width: 33.8125
+    height: 33.25
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20197
+    x: 558
+    y: 631
+    width: 33.1875
+    height: 31.5625
+    xOffset: 1.25
+    yOffset: 28.625
+    xAdvance: 36
+    scale: 1
+  - id: 20210
+    x: 277
+    y: 759
+    width: 33.3125
+    height: 33.125
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20214
+    x: 52
+    y: 444
+    width: 33.6875
+    height: 33.125
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20253
+    x: 52
+    y: 534
+    width: 33.6875
+    height: 33.1875
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20282
+    x: 322
+    y: 582
+    width: 32.6875
+    height: 33.1875
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20303
+    x: 142
+    y: 939
+    width: 33.875
+    height: 33.1875
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20307
+    x: 374
+    y: 984
+    width: 34.3125
+    height: 33.1875
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20309
+    x: 420
+    y: 984
+    width: 34.125
+    height: 33.125
+    xOffset: 0.875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20316
+    x: 142
+    y: 624
+    width: 33.6875
+    height: 33.1875
+    xOffset: 1.125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20351
+    x: 51
+    y: 39
+    width: 33.625
+    height: 33.125
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20418
+    x: 277
+    y: 624
+    width: 33.375
+    height: 33.1875
+    xOffset: 1.125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 20445
+    x: 6
+    y: 399
+    width: 34.125
+    height: 33.25
+    xOffset: 0.9375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20462
+    x: 142
+    y: 444
+    width: 33.625
+    height: 33.3125
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20498
+    x: 187
+    y: 354
+    width: 33.125
+    height: 33.125
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20596
+    x: 187
+    y: 849
+    width: 33.375
+    height: 33.25
+    xOffset: 0.9375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20633
+    x: 696
+    y: 894
+    width: 33.3125
+    height: 33.25
+    xOffset: 1.3125
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 20663
+    x: 232
+    y: 399
+    width: 33.625
+    height: 33.1875
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20778
+    x: 652
+    y: 939
+    width: 33.6875
+    height: 33.375
+    xOffset: 1.3125
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 20809
+    x: 321
+    y: 39
+    width: 33.75
+    height: 33.125
+    xOffset: 1.125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20837
+    x: 738
+    y: 806
+    width: 33.3125
+    height: 32.25
+    xOffset: 1.4375
+    yOffset: 29.375
+    xAdvance: 36
+    scale: 1
+  - id: 20840
+    x: 875
+    y: 850
+    width: 33.875
+    height: 32.125
+    xOffset: 1.25
+    yOffset: 30.5625
+    xAdvance: 36
+    scale: 1
+  - id: 20844
+    x: 468
+    y: 676
+    width: 33.125
+    height: 32.9375
+    xOffset: 1.5
+    yOffset: 29.8125
+    xAdvance: 36
+    scale: 1
+  - id: 20855
+    x: 918
+    y: 806
+    width: 33.0625
+    height: 32.125
+    xOffset: 1.4375
+    yOffset: 29.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20869
+    x: 378
+    y: 161
+    width: 29.625
+    height: 33.125
+    xOffset: 4.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20877
+    x: 828
+    y: 762
+    width: 33.625
+    height: 32.25
+    xOffset: 1.25
+    yOffset: 29.375
+    xAdvance: 36
+    scale: 1
+  - id: 20889
+    x: 601
+    y: 542
+    width: 33
+    height: 32.0625
+    xOffset: 1.5
+    yOffset: 29.1875
+    xAdvance: 36
+    scale: 1
+  - id: 20919
+    x: 186
+    y: 39
+    width: 33.5625
+    height: 33.125
+    xOffset: 1.625
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 20966
+    x: 96
+    y: 264
+    width: 33.75
+    height: 33.125
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 20986
+    x: 853
+    y: 281
+    width: 28.875
+    height: 33
+    xOffset: 4.1875
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 20998
+    x: 276
+    y: 84
+    width: 33.75
+    height: 33.1875
+    xOffset: 1.3125
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 21015
+    x: 865
+    y: 499
+    width: 32.75
+    height: 32.4375
+    xOffset: 1.0625
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 21028
+    x: 322
+    y: 537
+    width: 32.875
+    height: 33.0625
+    xOffset: 1.1875
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 21029
+    x: 777
+    y: 499
+    width: 32.9375
+    height: 32.4375
+    xOffset: 1.0625
+    yOffset: 29.625
+    xAdvance: 36
+    scale: 1
+  - id: 21069
+    x: 6
+    y: 84
+    width: 33.25
+    height: 33.125
+    xOffset: 1.375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 21147
+    x: 857
+    y: 411
+    width: 30.5625
+    height: 33.125
+    xOffset: 1.6875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 21161
+    x: 468
+    y: 720
+    width: 33.375
+    height: 32.625
+    xOffset: 1.0625
+    yOffset: 29.8125
+    xAdvance: 36
+    scale: 1
+  - id: 21205
+    x: 186
+    y: 129
+    width: 33.3125
+    height: 33.3125
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 21209
+    x: 328
+    y: 984
+    width: 34.125
+    height: 33.1875
+    xOffset: 1.1875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 21218
+    x: 967
+    y: 939
+    width: 33.25
+    height: 33.375
+    xOffset: 1.5
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 21335
+    x: 141
+    y: 84
+    width: 33.0625
+    height: 33.1875
+    xOffset: 1.5
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 21336
+    x: 97
+    y: 669
+    width: 33.5
+    height: 33.3125
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 21364
+    x: 603
+    y: 718
+    width: 33.0625
+    height: 33
+    xOffset: 1.25
+    yOffset: 30.125
+    xAdvance: 36
+    scale: 1
+  - id: 21451
+    x: 876
+    y: 894
+    width: 33.75
+    height: 33.1875
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 21454
+    x: 423
+    y: 895
+    width: 33.4375
+    height: 33.0625
+    xOffset: 1.4375
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 21462
+    x: 873
+    y: 762
+    width: 33.875
+    height: 32.125
+    xOffset: 1.375
+    yOffset: 29.1875
+    xAdvance: 36
+    scale: 1
+  - id: 21463
+    x: 52
+    y: 759
+    width: 33.5
+    height: 33.1875
+    xOffset: 1.4375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 21475
+    x: 670
+    y: 128
+    width: 26.75
+    height: 27.5
+    xOffset: 5.4375
+    yOffset: 25.75
+    xAdvance: 36
+    scale: 1
+  - id: 21476
+    x: 918
+    y: 595
+    width: 32.6875
+    height: 33.125
+    xOffset: 1.75
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 21488
+    x: 814
+    y: 383
+    width: 30.4375
+    height: 33.5625
+    xOffset: 2.375
+    yOffset: 30.625
+    xAdvance: 36
+    scale: 1
+  - id: 21490
+    x: 378
+    y: 542
+    width: 33
+    height: 33.1875
+    xOffset: 1.5
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 21516
+    x: 898
+    y: 331
+    width: 29.375
+    height: 31.6875
+    xOffset: 4
+    yOffset: 28.75
+    xAdvance: 36
+    scale: 1
+  - id: 21517
+    x: 466
+    y: 411
+    width: 31.375
+    height: 33.1875
+    xOffset: 1.125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 21521
+    x: 771
+    y: 377
+    width: 30.3125
+    height: 33.125
+    xOffset: 3.625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 21542
+    x: 688
+    y: 498
+    width: 32.875
+    height: 32.4375
+    xOffset: 1.125
+    yOffset: 29.625
+    xAdvance: 36
+    scale: 1
+  - id: 21608
+    x: 640
+    y: 371
+    width: 31.5625
+    height: 31.8125
+    xOffset: 1.25
+    yOffset: 29.0625
+    xAdvance: 36
+    scale: 1
+  - id: 21619
+    x: 689
+    y: 542
+    width: 32.4375
+    height: 32.75
+    xOffset: 2.6875
+    yOffset: 29.9375
+    xAdvance: 36
+    scale: 1
+  - id: 21629
+    x: 6
+    y: 894
+    width: 34.0625
+    height: 33.375
+    xOffset: 1.0625
+    yOffset: 30.5
+    xAdvance: 36
+    scale: 1
+  - id: 21697
+    x: 899
+    y: 374
+    width: 30.75
+    height: 32.3125
+    xOffset: 3.375
+    yOffset: 29.4375
+    xAdvance: 36
+    scale: 1
+  - id: 21807
+    x: 826
+    y: 543
+    width: 32.0625
+    height: 33.1875
+    xOffset: 2.75
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 21839
+    x: 464
+    y: 237
+    width: 30.3125
+    height: 32.1875
+    xOffset: 3.5625
+    yOffset: 29.3125
+    xAdvance: 36
+    scale: 1
+  - id: 22238
+    x: 812
+    y: 297
+    width: 29.375
+    height: 31.3125
+    xOffset: 3.9375
+    yOffset: 28.4375
+    xAdvance: 36
+    scale: 1
+  - id: 22256
+    x: 378
+    y: 206
+    width: 30.0625
+    height: 32.25
+    xOffset: 3.625
+    yOffset: 29.3125
+    xAdvance: 36
+    scale: 1
+  - id: 22303
+    x: 783
+    y: 675
+    width: 33.125
+    height: 31.4375
+    xOffset: 1.4375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 22320
+    x: 828
+    y: 675
+    width: 33.625
+    height: 31.9375
+    xOffset: 1.1875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 22521
+    x: 922
+    y: 939
+    width: 33.9375
+    height: 33.0625
+    xOffset: 1
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 22522
+    x: 423
+    y: 806
+    width: 33.8125
+    height: 32.375
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 22577
+    x: 231
+    y: 129
+    width: 33.8125
+    height: 33.4375
+    xOffset: 1.375
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 22580
+    x: 693
+    y: 718
+    width: 33.625
+    height: 32.9375
+    xOffset: 1.25
+    yOffset: 29.9375
+    xAdvance: 36
+    scale: 1
+  - id: 22721
+    x: 828
+    y: 806
+    width: 33.5
+    height: 32.3125
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 22730
+    x: 186
+    y: 219
+    width: 33.75
+    height: 33.25
+    xOffset: 1.0625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 22810
+    x: 468
+    y: 544
+    width: 32.5625
+    height: 33.25
+    xOffset: 1.8125
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 22812
+    x: 232
+    y: 534
+    width: 34
+    height: 33.25
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 22818
+    x: 232
+    y: 579
+    width: 33.1875
+    height: 33.25
+    xOffset: 1.3125
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 22823
+    x: 6
+    y: 129
+    width: 33.6875
+    height: 33.125
+    xOffset: 1.375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 22827
+    x: 97
+    y: 759
+    width: 33.1875
+    height: 33.0625
+    xOffset: 1.4375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 22833
+    x: 603
+    y: 762
+    width: 33.5625
+    height: 32.9375
+    xOffset: 1.3125
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 22900
+    x: 650
+    y: 850
+    width: 33.875
+    height: 32.9375
+    xOffset: 1.1875
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 22909
+    x: 322
+    y: 940
+    width: 34.0625
+    height: 33
+    xOffset: 0.875
+    yOffset: 30.125
+    xAdvance: 36
+    scale: 1
+  - id: 22937
+    x: 603
+    y: 674
+    width: 33.375
+    height: 33
+    xOffset: 1.25
+    yOffset: 30.125
+    xAdvance: 36
+    scale: 1
+  - id: 22971
+    x: 6
+    y: 264
+    width: 33.375
+    height: 33.5
+    xOffset: 1.375
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 22987
+    x: 52
+    y: 939
+    width: 33.625
+    height: 33.125
+    xOffset: 1.0625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 23064
+    x: 144
+    y: 984
+    width: 34.125
+    height: 33.1875
+    xOffset: 1.375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 23142
+    x: 142
+    y: 309
+    width: 33.625
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 23244
+    x: 232
+    y: 309
+    width: 33.9375
+    height: 33.125
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 23376
+    x: 732
+    y: 456
+    width: 33
+    height: 31.5
+    xOffset: 1.5625
+    yOffset: 28.6875
+    xAdvance: 36
+    scale: 1
+  - id: 23383
+    x: 960
+    y: 540
+    width: 32.9375
+    height: 33.3125
+    xOffset: 1.5625
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 23384
+    x: 697
+    y: 939
+    width: 33.4375
+    height: 33.1875
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 23403
+    x: 322
+    y: 492
+    width: 33
+    height: 33.125
+    xOffset: 1.4375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 23429
+    x: 513
+    y: 809
+    width: 33.125
+    height: 32.75
+    xOffset: 1.375
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 23436
+    x: 186
+    y: 174
+    width: 33.5625
+    height: 33.1875
+    xOffset: 1.3125
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 23450
+    x: 142
+    y: 534
+    width: 33.6875
+    height: 33.375
+    xOffset: 1.125
+    yOffset: 30.5
+    xAdvance: 36
+    scale: 1
+  - id: 23455
+    x: 322
+    y: 402
+    width: 32.875
+    height: 33.1875
+    xOffset: 1.6875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 23460
+    x: 820
+    y: 456
+    width: 32.9375
+    height: 32
+    xOffset: 1.5
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 23478
+    x: 52
+    y: 849
+    width: 33.3125
+    height: 33.25
+    xOffset: 1.3125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 23481
+    x: 921
+    y: 894
+    width: 33.5
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 23492
+    x: 322
+    y: 447
+    width: 32.875
+    height: 33.3125
+    xOffset: 1.6875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 23494
+    x: 516
+    y: 898
+    width: 33.125
+    height: 33.1875
+    xOffset: 1.25
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 23517
+    x: 97
+    y: 804
+    width: 33.5625
+    height: 33.5625
+    xOffset: 1.0625
+    yOffset: 30.6875
+    xAdvance: 36
+    scale: 1
+  - id: 23527
+    x: 187
+    y: 669
+    width: 33.1875
+    height: 33.625
+    xOffset: 1.4375
+    yOffset: 30.6875
+    xAdvance: 36
+    scale: 1
+  - id: 23550
+    x: 6
+    y: 714
+    width: 34.1875
+    height: 33.125
+    xOffset: 0.8125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 23567
+    x: 422
+    y: 498
+    width: 32.625
+    height: 32.6875
+    xOffset: 1.25
+    yOffset: 29.875
+    xAdvance: 36
+    scale: 1
+  - id: 23613
+    x: 920
+    y: 850
+    width: 33.6875
+    height: 32.25
+    xOffset: 1.4375
+    yOffset: 29.1875
+    xAdvance: 36
+    scale: 1
+  - id: 23627
+    x: 918
+    y: 762
+    width: 33.5
+    height: 32.25
+    xOffset: 1.3125
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 23646
+    x: 600
+    y: 498
+    width: 32.125
+    height: 32.4375
+    xOffset: 0.8125
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 24029
+    x: 725
+    y: 326
+    width: 30.9375
+    height: 31.625
+    xOffset: 1.375
+    yOffset: 28.75
+    xAdvance: 36
+    scale: 1
+  - id: 24030
+    x: 595
+    y: 337
+    width: 31.5625
+    height: 32
+    xOffset: 1.1875
+    yOffset: 29.125
+    xAdvance: 36
+    scale: 1
+  - id: 24039
+    x: 423
+    y: 630
+    width: 33.25
+    height: 32.1875
+    xOffset: 1.3125
+    yOffset: 29.3125
+    xAdvance: 36
+    scale: 1
+  - id: 24076
+    x: 231
+    y: 264
+    width: 33.3125
+    height: 33.375
+    xOffset: 1.3125
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 24115
+    x: 422
+    y: 542
+    width: 32.25
+    height: 33.0625
+    xOffset: 2.6875
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 24120
+    x: 963
+    y: 630
+    width: 32.75
+    height: 33.125
+    xOffset: 1.75
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 24180
+    x: 232
+    y: 489
+    width: 33.25
+    height: 33.75
+    xOffset: 1.3125
+    yOffset: 30.875
+    xAdvance: 36
+    scale: 1
+  - id: 24184
+    x: 322
+    y: 627
+    width: 33
+    height: 33.1875
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 24188
+    x: 513
+    y: 765
+    width: 33.3125
+    height: 32.8125
+    xOffset: 1.1875
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 24220
+    x: 277
+    y: 669
+    width: 33.125
+    height: 33.25
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 24230
+    x: 277
+    y: 444
+    width: 33.1875
+    height: 33.125
+    xOffset: 1.5
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 24235
+    x: 187
+    y: 894
+    width: 33.6875
+    height: 33.25
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 24341
+    x: 808
+    y: 253
+    width: 28.75
+    height: 32.8125
+    xOffset: 3.125
+    yOffset: 29.9375
+    xAdvance: 36
+    scale: 1
+  - id: 24403
+    x: 928
+    y: 188
+    width: 28
+    height: 33
+    xOffset: 3.875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 24444
+    x: 232
+    y: 714
+    width: 33.6875
+    height: 33.125
+    xOffset: 1.25
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 24453
+    x: 96
+    y: 219
+    width: 33.625
+    height: 33.125
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 24460
+    x: 6
+    y: 804
+    width: 34.125
+    height: 33.125
+    xOffset: 1.125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 24500
+    x: 6
+    y: 444
+    width: 34.125
+    height: 33.0625
+    xOffset: 0.9375
+    yOffset: 30.125
+    xAdvance: 36
+    scale: 1
+  - id: 24515
+    x: 963
+    y: 675
+    width: 34
+    height: 31.125
+    xOffset: 0.75
+    yOffset: 29.375
+    xAdvance: 36
+    scale: 1
+  - id: 24517
+    x: 738
+    y: 675
+    width: 33.1875
+    height: 31.5625
+    xOffset: 1.1875
+    yOffset: 29.9375
+    xAdvance: 36
+    scale: 1
+  - id: 24565
+    x: 378
+    y: 630
+    width: 34
+    height: 32.625
+    xOffset: 1
+    yOffset: 30.6875
+    xAdvance: 36
+    scale: 1
+  - id: 24605
+    x: 513
+    y: 590
+    width: 33.1875
+    height: 31.6875
+    xOffset: 1.3125
+    yOffset: 29.375
+    xAdvance: 36
+    scale: 1
+  - id: 24613
+    x: 556
+    y: 498
+    width: 32.9375
+    height: 32.75
+    xOffset: 1.4375
+    yOffset: 30.625
+    xAdvance: 36
+    scale: 1
+  - id: 24615
+    x: 51
+    y: 84
+    width: 33.875
+    height: 33.25
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 24656
+    x: 423
+    y: 587
+    width: 33.0625
+    height: 31.5
+    xOffset: 1.5
+    yOffset: 29.3125
+    xAdvance: 36
+    scale: 1
+  - id: 24687
+    x: 378
+    y: 454
+    width: 32.9375
+    height: 32.625
+    xOffset: 1.4375
+    yOffset: 30.625
+    xAdvance: 36
+    scale: 1
+  - id: 24746
+    x: 558
+    y: 762
+    width: 33.25
+    height: 32.125
+    xOffset: 1.375
+    yOffset: 29.9375
+    xAdvance: 36
+    scale: 1
+  - id: 24773
+    x: 6
+    y: 759
+    width: 34.1875
+    height: 33.25
+    xOffset: 0.8125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 24785
+    x: 648
+    y: 806
+    width: 33.0625
+    height: 32.6875
+    xOffset: 1.6875
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 24847
+    x: 378
+    y: 498
+    width: 32.625
+    height: 32.6875
+    xOffset: 1.625
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 24859
+    x: 958
+    y: 495
+    width: 32.8125
+    height: 33.25
+    xOffset: 1.6875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 24907
+    x: 909
+    y: 461
+    width: 32.8125
+    height: 32.8125
+    xOffset: 1.5
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 25152
+    x: 52
+    y: 894
+    width: 33.75
+    height: 33.0625
+    xOffset: 1.1875
+    yOffset: 30.0625
+    xAdvance: 36
+    scale: 1
+  - id: 25163
+    x: 52
+    y: 579
+    width: 33.9375
+    height: 33.0625
+    xOffset: 1
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 25171
+    x: 187
+    y: 309
+    width: 33.8125
+    height: 33.1875
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25201
+    x: 972
+    y: 984
+    width: 34.375
+    height: 33.1875
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25239
+    x: 232
+    y: 894
+    width: 34
+    height: 33.125
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25244
+    x: 466
+    y: 984
+    width: 34.125
+    height: 33.1875
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25269
+    x: 232
+    y: 939
+    width: 34
+    height: 33.1875
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25285
+    x: 378
+    y: 850
+    width: 33.5
+    height: 33.1875
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25298
+    x: 322
+    y: 850
+    width: 33.5625
+    height: 33.1875
+    xOffset: 0.875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25312
+    x: 52
+    y: 669
+    width: 33.6875
+    height: 33.125
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25335
+    x: 232
+    y: 804
+    width: 33.875
+    height: 33.25
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25345
+    x: 321
+    y: 174
+    width: 33.75
+    height: 33.1875
+    xOffset: 0.9375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25506
+    x: 606
+    y: 894
+    width: 33.5
+    height: 33.3125
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25658
+    x: 786
+    y: 894
+    width: 33.5
+    height: 33.25
+    xOffset: 1.125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25805
+    x: 142
+    y: 669
+    width: 33.625
+    height: 33.1875
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25918
+    x: 276
+    y: 39
+    width: 33.8125
+    height: 33.125
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25919
+    x: 277
+    y: 714
+    width: 33.9375
+    height: 33.0625
+    xOffset: 1.1875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 25937
+    x: 277
+    y: 579
+    width: 33.9375
+    height: 33.125
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25968
+    x: 231
+    y: 84
+    width: 33.9375
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 25991
+    x: 142
+    y: 714
+    width: 33.3125
+    height: 33.1875
+    xOffset: 1.5
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26009
+    x: 741
+    y: 894
+    width: 33.8125
+    height: 33.125
+    xOffset: 1.3125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 26029
+    x: 421
+    y: 409
+    width: 31.6875
+    height: 33.1875
+    xOffset: 3.25
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 26032
+    x: 231
+    y: 174
+    width: 33.6875
+    height: 33.25
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26041
+    x: 97
+    y: 444
+    width: 33.0625
+    height: 33.3125
+    xOffset: 1.5625
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 26063
+    x: 378
+    y: 940
+    width: 34.3125
+    height: 33
+    xOffset: 1
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 26085
+    x: 495
+    y: 113
+    width: 22.9375
+    height: 30.6875
+    xOffset: 7.25
+    yOffset: 28.0625
+    xAdvance: 36
+    scale: 1
+  - id: 26087
+    x: 980
+    y: 299
+    width: 28.875
+    height: 31.375
+    xOffset: 4.625
+    yOffset: 28.875
+    xAdvance: 36
+    scale: 1
+  - id: 26126
+    x: 421
+    y: 209
+    width: 31
+    height: 32.1875
+    xOffset: 2.8125
+    yOffset: 29.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26131
+    x: 685
+    y: 415
+    width: 31.1875
+    height: 32.4375
+    xOffset: 1.8125
+    yOffset: 29.375
+    xAdvance: 36
+    scale: 1
+  - id: 26178
+    x: 513
+    y: 545
+    width: 32.125
+    height: 33.0625
+    xOffset: 2.6875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 26217
+    x: 914
+    y: 505
+    width: 32.25
+    height: 33.125
+    xOffset: 2.6875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 26286
+    x: 6
+    y: 219
+    width: 33.625
+    height: 33.3125
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26292
+    x: 738
+    y: 718
+    width: 33.9375
+    height: 32.5625
+    xOffset: 1.0625
+    yOffset: 29.75
+    xAdvance: 36
+    scale: 1
+  - id: 26360
+    x: 231
+    y: 219
+    width: 33.125
+    height: 33.25
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26368
+    x: 648
+    y: 762
+    width: 33.375
+    height: 32.5
+    xOffset: 1.4375
+    yOffset: 29.5625
+    xAdvance: 36
+    scale: 1
+  - id: 26376
+    x: 883
+    y: 174
+    width: 27.6875
+    height: 31.625
+    xOffset: 1.625
+    yOffset: 28.8125
+    xAdvance: 36
+    scale: 1
+  - id: 26377
+    x: 6
+    y: 174
+    width: 33.0625
+    height: 33.3125
+    xOffset: 1.4375
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 26395
+    x: 510
+    y: 457
+    width: 33
+    height: 32.3125
+    xOffset: 1.4375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 26408
+    x: 926
+    y: 984
+    width: 34.25
+    height: 33.25
+    xOffset: 0.875
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 26411
+    x: 276
+    y: 174
+    width: 33.6875
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26413
+    x: 142
+    y: 849
+    width: 33.5625
+    height: 33.125
+    xOffset: 1
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 26448
+    x: 187
+    y: 804
+    width: 33.6875
+    height: 33.3125
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26465
+    x: 97
+    y: 624
+    width: 33.9375
+    height: 33.1875
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26522
+    x: 142
+    y: 804
+    width: 33.8125
+    height: 33.125
+    xOffset: 1.125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 26524
+    x: 648
+    y: 674
+    width: 33.6875
+    height: 32.375
+    xOffset: 1.125
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 26619
+    x: 378
+    y: 762
+    width: 33.125
+    height: 32.25
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26685
+    x: 877
+    y: 939
+    width: 33.5625
+    height: 33.625
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26834
+    x: 6
+    y: 939
+    width: 34.6875
+    height: 33.3125
+    xOffset: 0.6875
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 26885
+    x: 880
+    y: 984
+    width: 34.1875
+    height: 33.1875
+    xOffset: 0.875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 26989
+    x: 232
+    y: 669
+    width: 33.375
+    height: 33.1875
+    xOffset: 1.375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 27084
+    x: 742
+    y: 984
+    width: 34.3125
+    height: 33.125
+    xOffset: 0.75
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 27231
+    x: 6
+    y: 984
+    width: 34.1875
+    height: 33.6875
+    xOffset: 0.8125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 27425
+    x: 277
+    y: 804
+    width: 33.5
+    height: 33.25
+    xOffset: 1.4375
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 27468
+    x: 561
+    y: 894
+    width: 33.75
+    height: 33.0625
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 27490
+    x: 783
+    y: 632
+    width: 33.125
+    height: 31.1875
+    xOffset: 1.4375
+    yOffset: 29.75
+    xAdvance: 36
+    scale: 1
+  - id: 27507
+    x: 276
+    y: 219
+    width: 33.5
+    height: 33.25
+    xOffset: 1.375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 27508
+    x: 918
+    y: 718
+    width: 33.375
+    height: 32.5
+    xOffset: 1.3125
+    yOffset: 29.8125
+    xAdvance: 36
+    scale: 1
+  - id: 27515
+    x: 378
+    y: 587
+    width: 33.75
+    height: 31.5625
+    xOffset: 1.1875
+    yOffset: 28.8125
+    xAdvance: 36
+    scale: 1
+  - id: 27531
+    x: 96
+    y: 129
+    width: 33.75
+    height: 33.0625
+    xOffset: 1.3125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 27573
+    x: 834
+    y: 984
+    width: 34.125
+    height: 33.0625
+    xOffset: 0.9375
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 27597
+    x: 468
+    y: 589
+    width: 34
+    height: 31.9375
+    xOffset: 1
+    yOffset: 29.0625
+    xAdvance: 36
+    scale: 1
+  - id: 27598
+    x: 187
+    y: 579
+    width: 33.1875
+    height: 33.4375
+    xOffset: 1.5625
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 27663
+    x: 734
+    y: 543
+    width: 32.4375
+    height: 32.9375
+    xOffset: 2
+    yOffset: 30.125
+    xAdvance: 36
+    scale: 1
+  - id: 27671
+    x: 52
+    y: 804
+    width: 33.625
+    height: 33.625
+    xOffset: 1.4375
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 27700
+    x: 512
+    y: 984
+    width: 34.125
+    height: 33.25
+    xOffset: 1.0625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 27714
+    x: 378
+    y: 364
+    width: 31.6875
+    height: 33.0625
+    xOffset: 2.1875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 27770
+    x: 830
+    y: 850
+    width: 33.9375
+    height: 32.8125
+    xOffset: 1.125
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 27827
+    x: 648
+    y: 718
+    width: 33.375
+    height: 32.625
+    xOffset: 1.3125
+    yOffset: 29.75
+    xAdvance: 36
+    scale: 1
+  - id: 27833
+    x: 97
+    y: 399
+    width: 33.0625
+    height: 33.125
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 27880
+    x: 97
+    y: 354
+    width: 33.4375
+    height: 33.1875
+    xOffset: 1.375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 27963
+    x: 603
+    y: 806
+    width: 33.375
+    height: 33
+    xOffset: 1.25
+    yOffset: 29.9375
+    xAdvance: 36
+    scale: 1
+  - id: 28024
+    x: 963
+    y: 718
+    width: 33.375
+    height: 33
+    xOffset: 1.1875
+    yOffset: 30.125
+    xAdvance: 36
+    scale: 1
+  - id: 28204
+    x: 738
+    y: 587
+    width: 32.8125
+    height: 33.125
+    xOffset: 1.1875
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 28288
+    x: 322
+    y: 895
+    width: 33.4375
+    height: 33.1875
+    xOffset: 1.1875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 28310
+    x: 651
+    y: 894
+    width: 33.5
+    height: 33.4375
+    xOffset: 1
+    yOffset: 30.5
+    xAdvance: 36
+    scale: 1
+  - id: 28608
+    x: 231
+    y: 39
+    width: 34
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 28796
+    x: 277
+    y: 939
+    width: 33.1875
+    height: 33.125
+    xOffset: 1.25
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 28857
+    x: 51
+    y: 219
+    width: 33.0625
+    height: 33.5
+    xOffset: 1.3125
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 28858
+    x: 96
+    y: 39
+    width: 33.8125
+    height: 33.4375
+    xOffset: 1
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 28961
+    x: 142
+    y: 354
+    width: 33.375
+    height: 33.5
+    xOffset: 1.375
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 29105
+    x: 277
+    y: 894
+    width: 33.5
+    height: 33.4375
+    xOffset: 1.4375
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 29238
+    x: 738
+    y: 762
+    width: 33.3125
+    height: 32.4375
+    xOffset: 1.5625
+    yOffset: 29.625
+    xAdvance: 36
+    scale: 1
+  - id: 29256
+    x: 6
+    y: 354
+    width: 34.3125
+    height: 33.0625
+    xOffset: 1.25
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 29289
+    x: 277
+    y: 534
+    width: 33.25
+    height: 33.375
+    xOffset: 1.3125
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 29305
+    x: 142
+    y: 579
+    width: 33.75
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 29366
+    x: 423
+    y: 718
+    width: 33.3125
+    height: 33
+    xOffset: 1.5
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 29471
+    x: 650
+    y: 984
+    width: 34.3125
+    height: 33.5625
+    xOffset: 1.125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 29508
+    x: 187
+    y: 534
+    width: 33.9375
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 29702
+    x: 470
+    y: 942
+    width: 34.25
+    height: 30.5625
+    xOffset: 1.125
+    yOffset: 29
+    xAdvance: 36
+    scale: 1
+  - id: 29983
+    x: 918
+    y: 675
+    width: 33.375
+    height: 31.6875
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 29992
+    x: 728
+    y: 413
+    width: 31.1875
+    height: 31.9375
+    xOffset: 1.3125
+    yOffset: 29.0625
+    xAdvance: 36
+    scale: 1
+  - id: 30001
+    x: 968
+    y: 198
+    width: 27.8125
+    height: 32.875
+    xOffset: 5
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 30007
+    x: 685
+    y: 372
+    width: 31.125
+    height: 32
+    xOffset: 1.5
+    yOffset: 29.125
+    xAdvance: 36
+    scale: 1
+  - id: 30011
+    x: 821
+    y: 499
+    width: 32.875
+    height: 32.6875
+    xOffset: 1.625
+    yOffset: 29.875
+    xAdvance: 36
+    scale: 1
+  - id: 30028
+    x: 378
+    y: 718
+    width: 33.25
+    height: 32.375
+    xOffset: 1.5
+    yOffset: 29.4375
+    xAdvance: 36
+    scale: 1
+  - id: 30033
+    x: 513
+    y: 721
+    width: 33.25
+    height: 32.4375
+    xOffset: 1.25
+    yOffset: 29.9375
+    xAdvance: 36
+    scale: 1
+  - id: 30041
+    x: 558
+    y: 586
+    width: 32.1875
+    height: 33.25
+    xOffset: 1.625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 30053
+    x: 322
+    y: 357
+    width: 32.5625
+    height: 33.125
+    xOffset: 2.6875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 30097
+    x: 97
+    y: 579
+    width: 33.4375
+    height: 33.25
+    xOffset: 1.4375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 30149
+    x: 187
+    y: 444
+    width: 33.4375
+    height: 33.125
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 30330
+    x: 51
+    y: 264
+    width: 33.625
+    height: 33.0625
+    xOffset: 1.3125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 30340
+    x: 507
+    y: 352
+    width: 31.625
+    height: 33
+    xOffset: 3
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 30342
+    x: 782
+    y: 587
+    width: 32.5
+    height: 33.1875
+    xOffset: 1.6875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 30446
+    x: 378
+    y: 19
+    width: 23.5625
+    height: 31.6875
+    xOffset: 7.125
+    yOffset: 28.875
+    xAdvance: 36
+    scale: 1
+  - id: 30495
+    x: 52
+    y: 309
+    width: 33.25
+    height: 33.125
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 30528
+    x: 690
+    y: 586
+    width: 32.75
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 30693
+    x: 557
+    y: 542
+    width: 32.8125
+    height: 33
+    xOffset: 1.4375
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 30906
+    x: 97
+    y: 534
+    width: 33.5625
+    height: 33.125
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 31048
+    x: 236
+    y: 984
+    width: 34.1875
+    height: 33.125
+    xOffset: 0.625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 31062
+    x: 6
+    y: 669
+    width: 34.375
+    height: 33.125
+    xOffset: 0.75
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 31119
+    x: 321
+    y: 264
+    width: 33.875
+    height: 33.1875
+    xOffset: 0.5625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 31168
+    x: 470
+    y: 897
+    width: 33.625
+    height: 33.25
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 31169
+    x: 468
+    y: 808
+    width: 33.625
+    height: 33
+    xOffset: 1.1875
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 31192
+    x: 424
+    y: 940
+    width: 34.3125
+    height: 32.6875
+    xOffset: 0.5625
+    yOffset: 29.875
+    xAdvance: 36
+    scale: 1
+  - id: 31227
+    x: 6
+    y: 309
+    width: 34.5625
+    height: 33.375
+    xOffset: 0.5
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 31278
+    x: 788
+    y: 984
+    width: 34.375
+    height: 33.0625
+    xOffset: 0.5625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 31361
+    x: 468
+    y: 852
+    width: 33.4375
+    height: 33.25
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 31379
+    x: 466
+    y: 456
+    width: 33
+    height: 32.75
+    xOffset: 1.4375
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 31572
+    x: 51
+    y: 174
+    width: 33.6875
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 31574
+    x: 96
+    y: 174
+    width: 33.75
+    height: 33.25
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 31665
+    x: 142
+    y: 894
+    width: 33.1875
+    height: 33.1875
+    xOffset: 1.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 31777
+    x: 97
+    y: 714
+    width: 33.5
+    height: 33.25
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 32025
+    x: 97
+    y: 489
+    width: 33.9375
+    height: 33.6875
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 32066
+    x: 97
+    y: 894
+    width: 33.8125
+    height: 33.375
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 32117
+    x: 142
+    y: 759
+    width: 33.875
+    height: 33.3125
+    xOffset: 1.25
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 32154
+    x: 515
+    y: 853
+    width: 33.75
+    height: 33.25
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 32191
+    x: 187
+    y: 759
+    width: 33.0625
+    height: 33.1875
+    xOffset: 1.3125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 32209
+    x: 141
+    y: 219
+    width: 33.75
+    height: 33.1875
+    xOffset: 1.3125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 32232
+    x: 277
+    y: 489
+    width: 33.6875
+    height: 33.3125
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 32244
+    x: 97
+    y: 939
+    width: 34
+    height: 33.1875
+    xOffset: 1.125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 32283
+    x: 187
+    y: 399
+    width: 33.6875
+    height: 33.3125
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 32368
+    x: 6
+    y: 489
+    width: 34.25
+    height: 33.1875
+    xOffset: 1.1875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 32618
+    x: 513
+    y: 677
+    width: 33.0625
+    height: 32.4375
+    xOffset: 1.5
+    yOffset: 29.5625
+    xAdvance: 36
+    scale: 1
+  - id: 32622
+    x: 422
+    y: 454
+    width: 32.3125
+    height: 32.4375
+    xOffset: 2.125
+    yOffset: 29.625
+    xAdvance: 36
+    scale: 1
+  - id: 32624
+    x: 464
+    y: 322
+    width: 31.375
+    height: 32.5625
+    xOffset: 1.4375
+    yOffset: 29.6875
+    xAdvance: 36
+    scale: 1
+  - id: 32626
+    x: 378
+    y: 674
+    width: 33.0625
+    height: 32.5625
+    xOffset: 1.3125
+    yOffset: 29.6875
+    xAdvance: 36
+    scale: 1
+  - id: 32763
+    x: 787
+    y: 939
+    width: 33.625
+    height: 33.125
+    xOffset: 0.875
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 32773
+    x: 232
+    y: 849
+    width: 33.4375
+    height: 33.3125
+    xOffset: 1
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 32784
+    x: 783
+    y: 762
+    width: 33.5
+    height: 32.6875
+    xOffset: 1.5
+    yOffset: 29.8125
+    xAdvance: 36
+    scale: 1
+  - id: 32862
+    x: 507
+    y: 266
+    width: 30.1875
+    height: 32.125
+    xOffset: 3.5625
+    yOffset: 29.25
+    xAdvance: 36
+    scale: 1
+  - id: 32887
+    x: 321
+    y: 129
+    width: 33.8125
+    height: 33.75
+    xOffset: 1.125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 32972
+    x: 642
+    y: 414
+    width: 31.5625
+    height: 33.1875
+    xOffset: 2.1875
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 33021
+    x: 828
+    y: 588
+    width: 32.625
+    height: 33.3125
+    xOffset: 1.3125
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 33258
+    x: 366
+    y: 62
+    width: 23.125
+    height: 33.125
+    xOffset: 7.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 33391
+    x: 378
+    y: 409
+    width: 32
+    height: 33.375
+    xOffset: 2.875
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 33457
+    x: 832
+    y: 939
+    width: 33.4375
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 33510
+    x: 52
+    y: 714
+    width: 33.125
+    height: 33.3125
+    xOffset: 1.5
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 33521
+    x: 277
+    y: 399
+    width: 33.25
+    height: 33.1875
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 33618
+    x: 966
+    y: 894
+    width: 33.5
+    height: 33.1875
+    xOffset: 1.5
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 33988
+    x: 322
+    y: 717
+    width: 32.875
+    height: 33.25
+    xOffset: 1.5
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 34101
+    x: 187
+    y: 939
+    width: 33.75
+    height: 33.6875
+    xOffset: 1.25
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 34384
+    x: 322
+    y: 312
+    width: 32.875
+    height: 33.25
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 34892
+    x: 96
+    y: 84
+    width: 33.9375
+    height: 33.0625
+    xOffset: 1.0625
+    yOffset: 30.125
+    xAdvance: 36
+    scale: 1
+  - id: 35009
+    x: 52
+    y: 399
+    width: 33.5
+    height: 33.625
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 35010
+    x: 232
+    y: 354
+    width: 33.625
+    height: 33.125
+    xOffset: 1.0625
+    yOffset: 30.125
+    xAdvance: 36
+    scale: 1
+  - id: 35029
+    x: 6
+    y: 534
+    width: 34.5625
+    height: 33.25
+    xOffset: 1
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 35079
+    x: 190
+    y: 984
+    width: 34.25
+    height: 33.3125
+    xOffset: 0.875
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 35201
+    x: 378
+    y: 806
+    width: 33.25
+    height: 32.8125
+    xOffset: 1.3125
+    yOffset: 29.9375
+    xAdvance: 36
+    scale: 1
+  - id: 35211
+    x: 778
+    y: 543
+    width: 32.9375
+    height: 32.3125
+    xOffset: 1.5625
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 35226
+    x: 870
+    y: 543
+    width: 32.6875
+    height: 33.3125
+    xOffset: 1.6875
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 35242
+    x: 831
+    y: 894
+    width: 33.8125
+    height: 33.25
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 35299
+    x: 52
+    y: 624
+    width: 33.9375
+    height: 33.25
+    xOffset: 1.375
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 35336
+    x: 232
+    y: 759
+    width: 33.5
+    height: 33.25
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 35352
+    x: 644
+    y: 498
+    width: 33
+    height: 32.4375
+    xOffset: 1.25
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 35379
+    x: 513
+    y: 633
+    width: 33.75
+    height: 32.6875
+    xOffset: 1.3125
+    yOffset: 29.75
+    xAdvance: 36
+    scale: 1
+  - id: 35388
+    x: 740
+    y: 850
+    width: 33.5625
+    height: 32.375
+    xOffset: 1.3125
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 35430
+    x: 186
+    y: 84
+    width: 33.5625
+    height: 33.5625
+    xOffset: 1.375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 35441
+    x: 693
+    y: 762
+    width: 33.0625
+    height: 32.875
+    xOffset: 1.5625
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 35463
+    x: 6
+    y: 579
+    width: 34.375
+    height: 33.125
+    xOffset: 1.25
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 35469
+    x: 693
+    y: 674
+    width: 33.5
+    height: 32.375
+    xOffset: 1.25
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 35486
+    x: 423
+    y: 674
+    width: 33.5625
+    height: 32.4375
+    xOffset: 1.3125
+    yOffset: 29.5625
+    xAdvance: 36
+    scale: 1
+  - id: 35501
+    x: 276
+    y: 129
+    width: 33.5
+    height: 33.25
+    xOffset: 1.5
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 35506
+    x: 828
+    y: 718
+    width: 33.875
+    height: 32.375
+    xOffset: 1.3125
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 35519
+    x: 468
+    y: 764
+    width: 33.125
+    height: 32.6875
+    xOffset: 1.3125
+    yOffset: 29.8125
+    xAdvance: 36
+    scale: 1
+  - id: 35531
+    x: 558
+    y: 806
+    width: 33.5625
+    height: 33
+    xOffset: 1.25
+    yOffset: 30.125
+    xAdvance: 36
+    scale: 1
+  - id: 35598
+    x: 785
+    y: 850
+    width: 33.625
+    height: 32.75
+    xOffset: 1.3125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 35635
+    x: 468
+    y: 632
+    width: 33.25
+    height: 32.4375
+    xOffset: 1.3125
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 36024
+    x: 646
+    y: 586
+    width: 32.9375
+    height: 33.25
+    xOffset: 1.1875
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 36028
+    x: 963
+    y: 806
+    width: 33.625
+    height: 32.875
+    xOffset: 1.1875
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 36039
+    x: 602
+    y: 586
+    width: 32.625
+    height: 33.125
+    xOffset: 1.9375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 36196
+    x: 141
+    y: 264
+    width: 33.3125
+    height: 33.125
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 36215
+    x: 276
+    y: 264
+    width: 33.875
+    height: 33.125
+    xOffset: 1.0625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 36259
+    x: 186
+    y: 264
+    width: 33.9375
+    height: 33.25
+    xOffset: 0.8125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 36275
+    x: 693
+    y: 631
+    width: 33.4375
+    height: 32
+    xOffset: 1.4375
+    yOffset: 29.125
+    xAdvance: 36
+    scale: 1
+  - id: 36523
+    x: 597
+    y: 380
+    width: 31.625
+    height: 33.3125
+    xOffset: 2.3125
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 36554
+    x: 872
+    y: 588
+    width: 33
+    height: 33.25
+    xOffset: 1.5
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 36578
+    x: 141
+    y: 129
+    width: 33.25
+    height: 33.1875
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 36617
+    x: 607
+    y: 939
+    width: 33.1875
+    height: 33.6875
+    xOffset: 1.625
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 36786
+    x: 277
+    y: 309
+    width: 33.0625
+    height: 33.125
+    xOffset: 1.5625
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 36794
+    x: 603
+    y: 631
+    width: 33.5
+    height: 32
+    xOffset: 1.3125
+    yOffset: 29.25
+    xAdvance: 36
+    scale: 1
+  - id: 36796
+    x: 963
+    y: 762
+    width: 33.5625
+    height: 32.3125
+    xOffset: 1.3125
+    yOffset: 29.5
+    xAdvance: 36
+    scale: 1
+  - id: 36817
+    x: 187
+    y: 714
+    width: 33.5
+    height: 33.0625
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 36820
+    x: 783
+    y: 718
+    width: 33.4375
+    height: 32.5
+    xOffset: 1.3125
+    yOffset: 29.8125
+    xAdvance: 36
+    scale: 1
+  - id: 36861
+    x: 321
+    y: 219
+    width: 33.5
+    height: 33.1875
+    xOffset: 1.3125
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 36867
+    x: 423
+    y: 762
+    width: 33.3125
+    height: 32.6875
+    xOffset: 1.4375
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 36890
+    x: 558
+    y: 718
+    width: 33.3125
+    height: 32.5
+    xOffset: 1.4375
+    yOffset: 29.75
+    xAdvance: 36
+    scale: 1
+  - id: 36899
+    x: 97
+    y: 849
+    width: 33.375
+    height: 33.0625
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 36920
+    x: 378
+    y: 895
+    width: 33.5625
+    height: 33.125
+    xOffset: 1.3125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 36939
+    x: 605
+    y: 850
+    width: 33.375
+    height: 32.5625
+    xOffset: 1.4375
+    yOffset: 29.8125
+    xAdvance: 36
+    scale: 1
+  - id: 36947
+    x: 142
+    y: 399
+    width: 33.4375
+    height: 33.1875
+    xOffset: 1.3125
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 36949
+    x: 6
+    y: 39
+    width: 33.375
+    height: 33.1875
+    xOffset: 1.4375
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 37048
+    x: 560
+    y: 850
+    width: 33.8125
+    height: 33
+    xOffset: 1.3125
+    yOffset: 30.1875
+    xAdvance: 36
+    scale: 1
+  - id: 37096
+    x: 423
+    y: 850
+    width: 33.25
+    height: 33.25
+    xOffset: 1.5625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 37197
+    x: 695
+    y: 850
+    width: 33.5
+    height: 32.4375
+    xOffset: 1.4375
+    yOffset: 29.6875
+    xAdvance: 36
+    scale: 1
+  - id: 37325
+    x: 873
+    y: 806
+    width: 33.1875
+    height: 32.125
+    xOffset: 1.4375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 37329
+    x: 783
+    y: 806
+    width: 33.8125
+    height: 32.4375
+    xOffset: 1.0625
+    yOffset: 30.625
+    xAdvance: 36
+    scale: 1
+  - id: 37336
+    x: 141
+    y: 174
+    width: 33.875
+    height: 33.0625
+    xOffset: 0.75
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 37341
+    x: 52
+    y: 984
+    width: 34.25
+    height: 33.125
+    xOffset: 0.75
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 37507
+    x: 696
+    y: 984
+    width: 34.5
+    height: 33.25
+    xOffset: 0.3125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 37583
+    x: 98
+    y: 984
+    width: 34.4375
+    height: 33.0625
+    xOffset: 0.5625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 37664
+    x: 558
+    y: 984
+    width: 34.125
+    height: 33.0625
+    xOffset: 0.5625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 37749
+    x: 604
+    y: 984
+    width: 34.875
+    height: 33.0625
+    xOffset: 0.4375
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 38263
+    x: 322
+    y: 806
+    width: 33.25
+    height: 32.625
+    xOffset: 1.3125
+    yOffset: 29.875
+    xAdvance: 36
+    scale: 1
+  - id: 38281
+    x: 593
+    y: 293
+    width: 30.1875
+    height: 32.1875
+    xOffset: 3.5625
+    yOffset: 29.3125
+    xAdvance: 36
+    scale: 1
+  - id: 38283
+    x: 550
+    y: 281
+    width: 30.3125
+    height: 32.125
+    xOffset: 3.5625
+    yOffset: 29.3125
+    xAdvance: 36
+    scale: 1
+  - id: 38291
+    x: 728
+    y: 369
+    width: 30.1875
+    height: 32.1875
+    xOffset: 3.5625
+    yOffset: 29.3125
+    xAdvance: 36
+    scale: 1
+  - id: 38306
+    x: 638
+    y: 327
+    width: 30.1875
+    height: 32.125
+    xOffset: 3.5625
+    yOffset: 29.25
+    xAdvance: 36
+    scale: 1
+  - id: 38500
+    x: 916
+    y: 550
+    width: 32.1875
+    height: 33.3125
+    xOffset: 2.9375
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 38520
+    x: 552
+    y: 367
+    width: 32
+    height: 33.3125
+    xOffset: 2.8125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 38542
+    x: 464
+    y: 366
+    width: 31.6875
+    height: 33.25
+    xOffset: 3
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 38555
+    x: 421
+    y: 364
+    width: 31.875
+    height: 33.1875
+    xOffset: 3.0625
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 38560
+    x: 554
+    y: 412
+    width: 31.625
+    height: 33.1875
+    xOffset: 3
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 38583
+    x: 282
+    y: 984
+    width: 34.0625
+    height: 33.1875
+    xOffset: 1.125
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 38598
+    x: 277
+    y: 849
+    width: 34
+    height: 33.375
+    xOffset: 0.875
+    yOffset: 30.4375
+    xAdvance: 36
+    scale: 1
+  - id: 38609
+    x: 51
+    y: 129
+    width: 33.875
+    height: 33.125
+    xOffset: 1
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 38627
+    x: 562
+    y: 939
+    width: 33.75
+    height: 33.125
+    xOffset: 1.375
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 38651
+    x: 645
+    y: 542
+    width: 33
+    height: 32.0625
+    xOffset: 1.4375
+    yOffset: 29.8125
+    xAdvance: 36
+    scale: 1
+  - id: 38738
+    x: 962
+    y: 585
+    width: 32.3125
+    height: 33.1875
+    xOffset: 2
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 38750
+    x: 466
+    y: 500
+    width: 33
+    height: 32.8125
+    xOffset: 1.5
+    yOffset: 29.9375
+    xAdvance: 36
+    scale: 1
+  - id: 38754
+    x: 953
+    y: 451
+    width: 33
+    height: 32.4375
+    xOffset: 1.625
+    yOffset: 29.5625
+    xAdvance: 36
+    scale: 1
+  - id: 38899
+    x: 322
+    y: 672
+    width: 32.5
+    height: 33.125
+    xOffset: 1.8125
+    yOffset: 30.25
+    xAdvance: 36
+    scale: 1
+  - id: 38917
+    x: 558
+    y: 674
+    width: 33.5625
+    height: 32.8125
+    xOffset: 1.25
+    yOffset: 29.6875
+    xAdvance: 36
+    scale: 1
+  - id: 38936
+    x: 6
+    y: 624
+    width: 34.125
+    height: 33.5
+    xOffset: 0.75
+    yOffset: 30.375
+    xAdvance: 36
+    scale: 1
+  - id: 38988
+    x: 873
+    y: 718
+    width: 33.625
+    height: 32.6875
+    xOffset: 1.0625
+    yOffset: 29.875
+    xAdvance: 36
+    scale: 1
+  - id: 38996
+    x: 232
+    y: 624
+    width: 34
+    height: 33.125
+    xOffset: 0.875
+    yOffset: 30.0625
+    xAdvance: 36
+    scale: 1
+  - id: 39000
+    x: 693
+    y: 806
+    width: 33.8125
+    height: 32.8125
+    xOffset: 1
+    yOffset: 29.75
+    xAdvance: 36
+    scale: 1
+  - id: 39006
+    x: 142
+    y: 489
+    width: 33.3125
+    height: 33.0625
+    xOffset: 1.1875
+    yOffset: 30
+    xAdvance: 36
+    scale: 1
+  - id: 40644
+    x: 97
+    y: 309
+    width: 33.375
+    height: 33.1875
+    xOffset: 1.25
+    yOffset: 30.3125
+    xAdvance: 36
+    scale: 1
+  - id: 65281
+    x: 1012
+    y: 944
+    width: 4.5
+    height: 28.4375
+    xOffset: 15.75
+    yOffset: 27.8125
+    xAdvance: 36
+    scale: 1
+  - id: 65297
+    x: 1002
+    y: 461
+    width: 15.8125
+    height: 27.9375
+    xOffset: 10.25
+    yOffset: 27.6875
+    xAdvance: 36
+    scale: 1
+  - id: 65306
+    x: 1012
+    y: 910
+    width: 4.625
+    height: 22.75
+    xOffset: 15.625
+    yOffset: 23.75
+    xAdvance: 36
+    scale: 1
+  - id: 65311
+    x: 605
+    y: 37
+    width: 17.0625
+    height: 28.4375
+    xOffset: 8.6875
+    yOffset: 27.8125
+    xAdvance: 36
+    scale: 1
+  m_kerningInfo:
+    kerningPairs: []
+  m_kerningPair:
+    AscII_Left: 0
+    AscII_Right: 0
+    XadvanceOffset: 0
+  fallbackFontAssets: []
+  fontCreationSettings:
+    fontSourcePath:
+    fontSizingMode: 0
+    fontSize: 0
+    fontPadding: 0
+    fontPackingMode: 0
+    fontAtlasWidth: 0
+    fontAtlasHeight: 0
+    fontCharacterSet: 0
+    fontStyle: 0
+    fontStlyeModifier: 0
+    fontRenderMode: 0
+    fontKerning: 0
+  fontWeights:
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  normalStyle: 0
+  normalSpacingOffset: 0
+  boldStyle: 0.75
+  boldSpacing: 7
+  italicStyle: 35
+  tabSize: 10

@@ -1,0 +1,1507 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1349938409615206
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4129283768273907}
+  - component: {fileID: 114904539998809392}
+  m_Layer: 0
+  m_Name: I2Languages
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4129283768273907
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1349938409615206}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114904539998809392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1349938409615206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7554888af13e447d4982f6ad48f0af4b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  Google_WebServiceURL:
+  Google_SpreadsheetKey:
+  Google_SpreadsheetName:
+  Google_LastUpdatedVersion:
+  GoogleUpdateFrequency: 3
+  GoogleUpdateDelay: 5
+  mTerms:
+  - Term: Llave_entrada_mansion_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Golden Key
+    - Chiave Dorata
+    - Llave Dorada
+    - Clé dorée
+    - 黄金のカギ
+    Flags: 0000000000
+  - Term: palanca-inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Lever
+    - Leva
+    - Palanca
+    - 'Levier '
+    - てこ
+    Flags: 0000000000
+  - Term: palanca
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - It seems I need something to activate the electrical system
+    - Sembra che ho bisogno di qualcosa per attivare la corrente elettrica
+    - Vaya parece que necesito algo para activar la corriente electrica
+    - Il semble que j'ai besoin de quelque chose pour activer le courant électrique
+    - それは私が電流を活性化するために何か必要があるようです
+    Flags: 0000000000
+  - Term: Llave_cocina_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Old Key
+    - Chiave vecchia
+    - Llave vieja
+    - Ancienne clé
+    - 古いカギ
+    Flags: 0000000000
+  - Term: Aguja_gramofono
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Gramophone needle
+    - Puntina Giradischi
+    - Aguja de gramófono
+    - Aiguille de Gramophone
+    - 蓄音機の針
+    Flags: 0000000000
+  - Term: Llave_piano_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Small Key
+    - Chiave Piccola
+    - Llave Pequeña
+    - Petite clé
+    - 小さなカギ
+    Flags: 0000000000
+  - Term: woods_inventory
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Piece of Wood
+    - Legno
+    - Madera
+    - Du bois
+    - 木材
+    Flags: 0000000000
+  - Term: Pata_cabra_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - 'Crowbar '
+    - Piede di porco
+    - Pata de cabra
+    - Pied de biche
+    - 釘抜き
+    Flags: 0000000000
+  - Term: Lupa_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Magnifying glass
+    - Lente d'ingrandimento
+    - Lupa
+    - Loupe
+    - ルーペ
+    Flags: 0000000000
+  - Term: Cizalla_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Shears
+    - Cesoia
+    - Cizalla
+    - Cisaille
+    - 鋏
+    Flags: 0000000000
+  - Term: Guide1
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - "Wow! We are at last before the famous mansion where Mr. Hudson lived with his wife and his daughter Emily. This is likely to be our starting point. We will probably find all the answers we need. You must use your brains since Mr. Hudson was obsessed with security systems based on complex mechanisms, riddles..., and was very good at hiding objects.\r\nLet's go there!\r\nGood luck.\r\n"
+    - "Wow! Finalmente abbiamo davanti a noi la famosa villa dove il signor Hudson viveva con sua moglie e sua figlia Emily. Questo sarà senza dubbio il nostro punto di partenza. Sicuro che qui troveremo tutte le risposte di cui abbiamo bisogno. Dovrai usare la tua intelligenza, dato che il signor Hudson era ossessionato dai sistemi di sicurezza basati in complessi meccanismi e indovinelli, ed era molto bravo a nascondere oggetti.  \r\nIniziamo! \r\nBuona fortuna\r\n"
+    - "¡Wow! Al fin tenemos delante la famosa mansión donde el Sr. Hudson vivía con su mujer y su hija Emily. Éste será sin duda nuestro punto de partida. Seguro que aquí encontraremos todas las respuestas que necesitamos. Deberás usar tu inteligencia, puesto que el Sr. Hudson era un obsesionado de los sistemas de seguridad basados en complejos mecanismos, acertijos...,  y se le daba muy bien esconder objetos.  \r\n¡Vamos allá!\r\nMucha suerte.\r\n"
+    - "Waouh ! Nous avons enfin devant nous la célèbre demeure où M. Hudson a vécu avec sa femme et sa fille Emily. Il s’agit certainement de notre point de départ. Nous pouvons être sûrs d’y trouver toutes les réponses dont nous avons besoin. Vous devrez utiliser votre intelligence puisque M. Hudson était un obsédé par les systèmes de sécurité basés sur des mécanismes complexes et des énigmes et il maîtrisait à la perfection la dissimulation des objets.\r\nOn y va !\r\nBonne chance\r\n"
+    - "やった！ついにハドソン氏が妻や娘のエミリーと暮らした有名な大邸宅の前にやってきました。間違いなく、ここが私たちの出発点になります。必要な答えはすべてここで見つかるに違いありません。ハドソン氏は複雑なメカニズムに基づいたセキュリティーシステムにこだわり、モノを隠す力に長けていたため、あなたの知性を使う必要があります。\r\nさあ、始めましょう！\r\n幸運を祈ります\r\n"
+    Flags: 0000000000
+  - Term: Guide2
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - It seems that this is the house where Mr. Hudson kept had his slaves. The suffering that has been experienced here can be sensed in the atmosphere. You must do everything possible to help me find evidence and get the answers to solve the whole mystery.
+    - Sembra che questa sia la casa dove il signor Hudson teneva i suoi schiavi. Si sente nell'aria la sofferenza vissuta qui. Dovrai fare tutto il possibile per aiutarmi a trovare prove ed ottenere le risposte per risolvere tutto questo mistero.
+    - Parece que esta es la casa donde el Sr. Hudson tenía a sus esclavos. Se puede percibir en el aire el sufrimiento que se ha vivido aquí. Debes hacer todo lo posible por ayudarme a encontrar pruebas y obtener las respuestas para resolver todo este misterio.
+    - Il semble que c’est la maison où M. Hudson avait ses esclaves. La souffrance vécue ici peut être perçue dans l’air. Vous devez faire de votre mieux pour m’aider à trouver des preuves et obtenir les réponses afin de résoudre ce mystère.
+    - これはハドソン氏が奴隷を所有していた家のようです。家の気配からはここで受けてきた苦しみが伺えます。証拠を見つけてすべての謎を解決するための答えを見つけることができるよう、お手伝いに全力を尽くしてください。
+    Flags: 0000000000
+  - Term: Medallion_rojo_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Red Medallion
+    - Medaglione Rosso
+    - Medallón Rojo
+    - Médaillon Rouge
+    - 赤メダル
+    Flags: 0000000000
+  - Term: martillo_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Hammer
+    - Martello
+    - Martillo
+    - Marteau
+    - 槌
+    Flags: 0000000000
+  - Term: Medallon_verde_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Green Medallion
+    - Medaglione Verde
+    - Medallón Verde
+    - Médaillon Vert
+    - 緑メダル
+    Flags: 0000000000
+  - Term: Llave_habitacion_exclavos_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Small Key
+    - Chiave Piccola
+    - Llave Pequeña
+    - Petite clé
+    - 小さなカギ
+    Flags: 0000000000
+  - Term: Pomo_puerta_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Knob
+    - Pomolo
+    - Pomo
+    - 'Poignée '
+    - ノブ
+    Flags: 0000000000
+  - Term: fichas_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Tokens
+    - Schede
+    - Fichas
+    - Jeton en Pierre
+    - 札
+    Flags: 0000000000
+  - Term: Medallon_azul_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Blue Medallion
+    - Medaglione Blu
+    - Medallón Azul
+    - Médaillon Bleu
+    - 青メダル
+    Flags: 0000000000
+  - Term: Ganzua_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Lock pick
+    - Grimaldello
+    - Ganzúa
+    - Clé passe-partout
+    - ピックロックツール
+    Flags: 0000000000
+  - Term: Medallon_amarillo_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Yellow Medallion
+    - Medaglione Giallo
+    - Medallón Amarillo
+    - Médaillon Jaune
+    - 黄メダル
+    Flags: 0000000000
+  - Term: aseo
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - It doesn’t work, it seems that there’s no longer any water supply in the house.
+    - Non funziona, la casa non ha più acqua
+    - No funciona, parece que la casa ya no tiene agua
+    - Ça ne marche plus, il semble que la maison n’a pas accès à l’eau potable
+    - 機能しません。この家には水がなくなっているようです
+    Flags: 0000000000
+  - Term: noutil
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - A box with no particular utility.
+    - Una scatola senza utilità
+    - Una caja sin utilidad.
+    - Une boîte sans utilité
+    - 無用の箱
+    Flags: 0000000000
+  - Term: hudsoncuadro
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - A picture of Mr. Hudson.
+    - Un quadro del signor Hudson
+    - Un cuadro del señor Hudson
+    - Un tableau de Mr Hudson
+    - ハドソン氏の1枚の絵
+    Flags: 0000000000
+  - Term: escopeta
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - It looks like Mr. Hudson's shotgun for hunting.
+    - Sembra il fucile da caccia del signor Hudson
+    - Parece la escopeta de caza del señor Hudson.
+    - On dirait que c’est le fusil de chasse de Mr Hudson
+    - ハドソン氏の猟銃のようです
+    Flags: 0000000000
+  - Term: tazas
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Some old cups...
+    - Delle tazze vecchie...
+    - Una tazas viejas...
+    - De vieilles tasses...
+    - 古いカップ...
+    Flags: 0000000000
+  - Term: sangre
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - An old, broken-down refrigerator...
+    - Un frigorifero vecchio e rotto...
+    - Un frigorífco viejo y estropeado...
+    - Un réfrigérateur vieux et abîmé...
+    - ボロボロの古い冷蔵庫...
+    Flags: 0000000000
+  - Term: cuadroexclavos
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - A picture of the slaves who lived here.
+    - Una foto degli schiavi che vivevano qui
+    - Una foto de los esclavos que vivían aquí.
+    - Une photo des esclaves qui habitaient ici
+    - ここに住んでいた奴隷の写真
+    Flags: 0000000000
+  - Term: bicicleta
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - A bicycle. It's rusty and old...
+    - Una bicicletta, è arrugginita e vecchia...
+    - Una bicicleta. Está oxidada y vieja...
+    - Une bicyclette, elle est rouillée et vieille...
+    - 1台の自転車、さびていて古いです...
+    Flags: 0000000000
+  - Term: noluz
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - I can’t see anything. I need to activate the light
+    - Non vedo nulla, ho bisogno di attivare la luce
+    - No veo nada. Necesito activar la luz
+    - Je ne vois rien, j’ai besoin d’activer l’éclairage
+    - 何も見えません、電気が使えるようにする必要があります
+    Flags: 0000000000
+  - Term: puertacerrada1
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - It’s locked. I need something to break the lock with.
+    - È chiusa, ho bisogno di qualcosa per rompere il lucchetto
+    - Está cerrada. Necesito algo para romper el candado.
+    - Elle est fermée, j’ai besoin de quelque chose pour faire sauter le cadenas
+    - 鍵がかかっています。南京錠を開けるための何かが必要です
+    Flags: 0000000000
+  - Term: puertaganzua
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - The lock is broken. I'm going to need something to open the door with.
+    - La serratura è rotta, ho bisogno di qualcosa per poter aprire la porta
+    - La cerradura está rota. Voy a necesitar algo para poder abrir la puerta.
+    - Le verrou est cassé, j’ai besoin de quelque chose pour ouvrir la porte
+    - 錠前が壊れています。ドアを開けるための何かが必要です
+    Flags: 0000000000
+  - Term: cerradaconllave
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - This door is locked.
+    - Questa porta è chiusa a chiave
+    - Esta puerta está cerrada con llave.
+    - Cette porte est verrouillée
+    - このドアには鍵がかかっています
+    Flags: 0000000000
+  - Term: cerradapanel
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - 'To open this door I will need to enter a code into the security panel. '
+    - Per aprire questa porta ho bisogno di sbloccare il pannello di sicurezza
+    - Para abrir esta puerta voy a necesitar desbloquear el panel de seguridad
+    - J’ai besoin de déverrouiller le panneau de sécurité pour ouvrir cette porte
+    - このドアを開くには、セキュリティーパネルを解除する必要があります
+    Flags: 0000000000
+  - Term: aguja
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - The needle in this gramophone is missing...
+    - A questo giradischi manca la puntina...
+    - A este gramófono le falta la aguja...
+    - Ce gramophone n’a pas d’aiguille...
+    - この蓄音機には針がありません...
+    Flags: 0000000000
+  - Term: accesococina
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - It seems that this door leads to the kitchen, but it’s closed...
+    - Sembra che da questa porta si accede alla cucina, ma è chiusa...
+    - Parece que esta puerta lleva a la cocina, pero está cerrada...
+    - Il semble que cette porte mène à la cuisine, mais elle est fermée...
+    - このドアは、台所につながっているように見えますが、閉まっています…
+    Flags: 0000000000
+  - Term: faltapomo
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - The knob to open this door is missing...
+    - A questa porta manca il pomolo per poterla aprire...
+    - A esta puerta le falta el pomo para poder abrirla...
+    - Il manque la poignée de cette porte pour pouvoir l’ouvrir...
+    - このドアを開こうにもドアノブがありません...
+    Flags: 0000000000
+  - Term: puzleinc
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - This puzzle seems incomplete...
+    - Questo puzzle sembra incompleto...
+    - Este puzzle parece incompleto...
+    - Ce puzzle semble incomplet...
+    - このパズルは不完全なようです...
+    Flags: 0000000000
+  - Term: medallon
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - It seems that some type of medallion fits here.
+    - Sembra che qui si possa inserire qualche medaglione
+    - Parece que aquí encaja algún tipo de medallón
+    - Il semble que l’on peut emboîter ici une sorte de médaillon
+    - ここに特定の種類のメダルがはまるようです
+    Flags: 0000000000
+  - Term: martillo
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - It seems that this wall has been manipulated.
+    - Sembra che questa parete sia stata manomessa
+    - Parece que esta pared ha sido manipulada
+    - Il semble que ce mur a été manipulé
+    - この壁は操作されているようです
+    Flags: 0000000000
+  - Term: rnd1
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - This object does not seem to work here.
+    - Sembra che quest'oggetto non funzioni qui
+    - Este objeto no parece funcionar aquí.
+    - Cet objet ne semble pas fonctionner ici
+    - このオブジェクトは、ここで動作しているようには見えません
+    Flags: 0000000000
+  - Term: rn2
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - This makes no sense...
+    - Non ha senso...
+    - Esto no tiene sentido...
+    - Cela n’a aucun sens...
+    - これは意味がありません...
+    Flags: 0000000000
+  - Term: rnd3
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Wrong object. Try another one.
+    - Oggetto errato, prova con un altro
+    - Objeto erróneo. Prueba con otro.
+    - Objet erroné, essayez avec un autre
+    - 間違ったオブジェクト、別のを試してみてください
+    Flags: 0000000000
+  - Term: muyalto
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - I need to fix the ladder first...
+    - Prima ho bisogno di riparare la scala...
+    - Necesito arreglar la escalera primero...
+    - J’ai besoin de réparer d’abord l’échelle...
+    - まず階段を修理する必要があります...
+    Flags: 0000000000
+  - Term: necesitopata
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - I need some tool to pry...
+    - Ho bisogno di qualche strumento per fare leva...
+    - Necesito alguna herramienta para hacer palanca...
+    - J’ai besoin d’un outil pour faire levier...
+    - レバーを使うには何か道具が必要です...
+    Flags: 0000000000
+  - Term: troncos
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - The ladder is broken. I need to fix it...
+    - La scala è rotta, devo ripararla...
+    - La escalera está rota. Necesito arreglarla...
+    - L’échelle est cassée, j’ai besoin de la réparer...
+    - はしごが壊れています、修理する必要があります...
+    Flags: 0000000000
+  - Term: heoidoalgo
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Wow! A door has opened. Let's see!
+    - Caspita! Si è aperta una porta. Andiamo a vedere!
+    - ¡Vaya! Una puerta se ha abierto ¡Vamos a ver!
+    - Tiens ! Une porte s’est ouverte. Allons voir !
+    - おっと！１つのドアが開いています。見てみましょう！
+    Flags: 0000000000
+  - Term: trozo_carta_1_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Piece of paper
+    - Pezzo di Carta
+    - Trozo de papel
+    - Un morceau de papier
+    - 紙きれ
+    Flags: 0000000000
+  - Term: Alicates_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Pliers
+    - Pinze
+    - Alicates
+    - Pince universelle
+    - ペンチ
+    Flags: 0000000000
+  - Term: Pesa_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Weight
+    - Manubrio
+    - Pesa
+    - 'Balance '
+    - おもし
+    Flags: 0000000000
+  - Term: manivela_aseo_esclavos_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - 'Handle '
+    - Maniglia
+    - Tirador
+    - Manivelle
+    - クランク
+    Flags: 0000000000
+  - Term: llave_caja_herramientas_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - "Key\r tools\r"
+    - Chiave Strumenti
+    - Llave Herramientas
+    - Clé pour boîte à outils
+    - キーツール
+    Flags: 0000000000
+  - Term: Navaja_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Knife
+    - Navaja
+    - Navaja
+    - Couteau
+    - ナイフ
+    Flags: 0000000000
+  - Term: cajaherramientascerrada
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - The padlock is closed.
+    - Il lucchetto è chiuso
+    - El candado está cerrado.
+    - Le cadenas est fermé
+    - 南京錠がかけられています
+    Flags: 0000000000
+  - Term: necesitapesa
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - A balance… if I had something to weigh, maybe...
+    - Una bilancia... Forse, se avessi qualcosa da pesare...
+    - Una balanza... Si tuviera algo para pesar, quizás...
+    - Une balance... il me faudrait sans doute un appareil de pesage...
+    - １つのはかり... たぶん重さを測る何かがあれば...
+    Flags: 0000000000
+  - Term: necesitoalicates
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - I need something to cut the wire with.
+    - Ho bisogno di qualcosa per tagliare il filo di ferro
+    - Necesito algo para cortar el alambre
+    - J’ai besoin de quelque chose pour couper le fil de fer
+    - ワイヤーをカットする何かが必要です
+    Flags: 0000000000
+  - Term: silloncosido
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - There is something inside the armchair...
+    - C'è qualcosa all'interno della poltrona...
+    - Hay algo en el interior del sillón...
+    - Il y a quelque chose à l’intérieur du fauteuil...
+    - 椅子の内側に何かがあります...
+    Flags: 0000000000
+  - Term: unmural
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - A noticeboard. It seems that I can put papers here.
+    - Un muro, forse qui posso mettere dei fogli
+    - Un mural Parece que aquí puedo poner papeles.
+    - Un tableau d’affichage, il semble que je peux y placer des papiers.
+    - 1枚の壁画、ここに紙を貼ることができるようです
+    Flags: 0000000000
+  - Term: faltamanivela
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - 'I can not open the drawer: the handle is missing...'
+    - Non posso aprire il cassetto, manca la maniglia...
+    - No puedo abrir el cajón; falta el tirador...
+    - Je ne peux pas ouvrir le tiroir, il n’y a pas de manivelle...
+    - ハンドルがないので箱を開けることができません…
+    Flags: 0000000000
+  - Term: lupatexto
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - 'The text is very small. I need something to see it better. '
+    - Il testo è troppo piccolo, ho bisogno di qualcosa per poter vedere meglio
+    - El texto es muy pequeño. Necesito algo para verlo mejor.
+    - Le texte est écrit en petits caractères, j’ai besoin de quelque chose pour mieux le voir
+    - テキストの文字がとても小さいです。見えるようになるには何かが必要です
+    Flags: 0000000000
+  - Term: Guide3
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - "We have finally solved the mysterious case. Thanks to your help, justice can be done and we will take this case to court, where we will ask for the donation of all his lands to the relatives and descendants of the people who suffered so much here. I knew that little Emily would be our key to find the solution.\r\nThe only things pending now are the paperwork and that everyone knows the truth.\r\n"
+    - "Finalmente abbiamo risolto il misterioso caso. Grazie al tuo aiuto si potrà fare giustizia e portare questo caso nei tribunali, dove chiederemo la donazione di tutti i suoi terreni ai familiari e discendenti delle persone che qui hanno tanto sofferto. Sapevo che la piccola Emily sarebbe stata l'elemento chiave per trovare la soluzione. \r\nRestano solo le formalità e che tutti conoscano la verità.\r\n"
+    - "Al fin hemos resuelto el misterioso caso. Gracias a tu ayuda, se podrá hacer justicia y llevaremos este caso ante los tribunales, donde pediremos la donación  de todos sus terrenos a los familiares y descendientes de las personas que tanto sufrieron aquí. Sabía que la pequeña Emily sería nuestra pieza clave para dar con la solución.\r\nYa solo queda el papeleo y que todo el mundo conozca la verdad.\r\n"
+    - "Nous avons enfin résolu ce cas mystérieux. Grâce à votre aide, la justice est possible et nous allons porter cette affaire devant les tribunaux, où nous allons demander le don de tous ses terrains aux familles et descendants des personnes qui ont tellement souffert ici. Je savais que la petite Emily serait l’élément clé pour trouver la solution.\r\nIl ne reste que les démarches administratives et que tout le monde sache la vérité.\r\n"
+    - "ついに謎の事件を解決しました。あなたのお手伝いのおかげで、この事件を裁判にかけ、ハドソン氏のすべての土地を、ここで大いに苦しんだ人々の家族や子孫に寄付するよう要請することができます。幼いエミリーが解決のカギとなるであろうということはわかっていました。\r\n万人が真実を知るには、事務処理を待つばかりです。\r\n"
+    Flags: 0000000000
+  - Term: Guide4
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Wow! This must be Mr. Hudson's office, the place where he probably planned all his schemes and atrocities. We practically have already checked the whole house. We are likely to find here some clue relevant to the case.
+    - Caspita! Questo deve essere l'ufficio del signor Hudson, dove sicuramente progettava i suoi stratagemmi e atrocità. Abbiamo già controllato tutta la casa. Sicuro che qui troveremo qualche indizio rilevante per il caso.
+    - ¡Vaya! Este debe de ser el despacho del Sr. Hudson, donde seguramente planeaba todas sus artimañas y atrocidades. Ya hemos revisado prácticamente toda la casa.  Probablemente encontraremos aquí alguna pista relevante para el caso.
+    - Tiens ! Ça doit être le bureau de M. Hudson, là où il planifiait toutes ses astuces et ses atrocités. Nous avons révisé pratiquement toute la maison. Nous y trouverons certainement les indices pertinents pour cette affaire.
+    - おっと！これはハドソン氏の事務所に違いありません。ここであらゆる策略と残虐行為が練られたのです。家全体の調査はすでに事実上ほぼ終了しています。ここで、事件に関連する手がかりがいくつか見つかるはずです。
+    Flags: 0000000000
+  - Term: Guide5
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Hummm... Why have I got the impression that this bedroom hides something? Mr. and Mrs. Hudson probably used to sleep here. Be careful not to miss anything, because he will not make it easy for us.
+    - 'mmm...ho la sensazione che questa camera da letto nasconda qualcosa. Sicuro che qui dormivano il signore e la signora Hudson. Non perderti nessun dettaglio perché non sarà una passeggiata.  '
+    - 'Mmmm… ¿Por qué me da que este dormitorio oculta algo? Seguro que aquí dormían el Sr. y la Sra. Hudson. Ten cuidado que no se te escape nada, porque no nos lo pondrá nada fácil.  '
+    - Hmm... Il me semble bien que cette salle cache sans doute quelque chose. M. et Mme Hudson dormaient sûrement ici. Pourvu que rien ne vous échappe parce que ça ne va pas être chose facile d’y arriver.
+    - ウーン、なぜかこの寝室に何か隠されているような気がします。ハドソン夫妻はここで寝ていたに違いありません。簡単ではありませんから、何ひとつ見逃さないように気をつけてください。
+    Flags: 0000000000
+  - Term: Guide6
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - 'My suspicions were right: they lived in inhuman conditions and he made them suffer every day. I hope there are more letters like this one and that someone with a good heart read them. From now on do not lower your guard and pay attention to everything you see.'
+    - 'I miei sospetti erano fondati, vivevano in condizioni disumane e soffrivano ogni giorno. Spero che ci siano altre lettere come questa e che le abbia viste qualcuno di buon cuore. D''ora in poi, non abbassare la guardia e fai attenzione a tutto ciò che vedi.   '
+    - 'Eran ciertas mis sospechas: vivían en condiciones infrahumanas y les hacían sufrir a diario. Espero que haya más cartas como esta y que alguien con buen corazón las viera. A partir de ahora no bajes la guardia y fíjate en todo lo que veas.   '
+    - Mes soupçons étaient vrais, ils vivaient dans des conditions inhumaines et ils les faisaient souffrir tous les jours. J’espère qu’il ne reste plus de lettres comme celle-ci et que quelqu'un ayant un bon cœur les a vues. Maintenant, restez très vigilant et observez bien tout ce que vous voyez.
+    - 奴隷を非人間的な条件下で生活させ、日常的に苦しめていたという私の疑惑は確かでした。これと同じような手紙がもっと見つかり、良心をもった方がそのような手紙を見てくださることを願っています。これから油断せず、目に入るすべてのものを注意して見てください。
+    Flags: 0000000000
+  - Term: pintura
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - It seems that Mrs. Hudson was passionate about painting...
+    - Sembra che la signora Hudson era un'appassionata di pittura...
+    - Parece que la Sra Hudson era una apasionada de la pintura...
+    - Il semble que Mme Hudson était passionné de peinture...
+    - ハドソン婦人は絵が趣味だったようです...
+    Flags: 0000000000
+  - Term: Sé que puedes ayudarnos. El sr. Hudson es un ser malvado, parece que nos trata muy bien cuando estamos en los campos de algodón, delante de los vecinos o del servicio, pero cuando termina la jornada, nos coloca a todos en línea mientras nos castigan uno por uno. Necesitamos que nos ayudes, cada día es un infierno para todos nosotros. Por favor, pide ayuda si todavía queda algo de humanidad en el mundo. Mi mujer está enferma y no sé cuánto tiempo más durará en estas condiciones. Yo no puedo hacer nada. Cada vez que intento ayudarla me atan a un palo y me atizan con un látigo hasta que caigo al suelo inconsciente. Date prisa, sé que tú puedes ayudarnos, eres nuestra única esperanza para salir de aquí con vida. Esta carta que te escribo, podría ser la última.
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Flags: 0000000000
+  - Term: carta1
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - I know you can help us. Mr. Hudson is an evil person. He seems to treats us very well when we are in the cotton fields, before the neighbors or the servants, but at the end of the day he makes us all stand in line while they punish us one by one. We need you to help us, every day is hell for all of us. Please ask for help if there is still some humanity left in the world. My wife is sick and I don’t know how long she will last in these conditions. I can’t do anything. Every time I try to help, they tie me to a stick and flog me with a whip until I fall to the ground unconscious. Hurry up, I know you can help us, you are our only hope to get out of here alive. This letter that I’m writing to you may be the last one.
+    - 'So che puoi aiutarci. Il signor Hudson era un essere malvagio, sembra che ci tratta bene quando siamo nei campi di cotone, davanti ai vicini o alla servitù, ma quando finisce la giornata, ci mette tutti in fila e ci castiga uno ad uno. Abbiamo bisogno del tuo aiuto, ogni giorno è un inferno per noi. Per favore, chiedi aiuto se resta ancora un po'' di umanità nel mondo. Mia moglie è malata e non so quanto altro tempo resisterà in queste condizioni. Io non posso fare nulla. Ogni volta che cerco di aiutarla mi legano a un palo e mi frustano fino a cadere a terra incosciente. Sbrigati, so che puoi aiutarci, sei la nostra unica speranza per uscire da qui con vita. Questa lettera che ti scrivo potrebbe essere l''ultima.  '
+    - 'Sé que puedes ayudarnos. El sr. Hudson es un ser malvado; parece que nos trata muy bien cuando estamos en los campos de algodón, delante de los vecinos o del servicio, pero cuando termina la jornada nos coloca a todos en línea mientras nos castigan uno por uno. Necesitamos que nos ayudes, cada día es un infierno para todos nosotros. Por favor, pide ayuda si todavía queda algo de humanidad en el mundo. Mi mujer está enferma y no sé cuánto tiempo más durará en estas condiciones. Yo no puedo hacer nada. Cada vez que intento ayudarla me atan a un palo y me atizan con un látigo hasta que caigo al suelo inconsciente. Date prisa, sé que tú puedes ayudarnos, eres nuestra única esperanza para salir de aquí con vida. Esta carta que te escribo podría ser la última. '
+    - Je sais que vous pouvez nous aider. M. Hudson est un être diabolique qui semble nous traiter très bien quand nous sommes dans les champs de coton, devant les voisins ou le service, mais quand la journée de travail conclut, il nous met tous en ligne et nous punit un par un. Nous avons besoin de votre aide, chaque jour devient un enfer pour nous tous. S’il vous plaît, demandez de l’aide s’il reste encore un peu d’humanité dans le monde. Ma femme est malade et je ne sais pas combien de temps elle pourra survivre dans ces conditions. Moi, je ne peux rien faire. Chaque fois que j’essaie de l’aider, ils m’attachent à un poteau et ils me donnent des coups de fouet jusqu'à ce que je tombe inconscient par terre. Dépêchez-vous, je sais que vous pouvez nous aider, vous êtes notre seul espoir de sortir d’ici vivants. La lettre que je vous écris, pourrait être la dernière.
+    - あなたが私たちを手伝ってくださることを知っています。ハドソン氏は悪人です。私たちが綿畑にいる間、近所の人や使用人の前では丁寧に扱ってくれているように見えますが、1日が終わると皆を一列に並べ一人ずつ罰を与えます。どうか私たちを助けてください。皆、毎日が地獄です。世界にまだヒューマニズムというものが残っているのなら助けを求めてください。私の妻は病気で、この状態でいつまで生きていられるかわかりません。私にはどうすることはできません。私は妻を助けようとするたびに棒に縛りつけられ、気を失って地面に倒れるまでムチで打たれます。急いで。あなたなら私たちを助けることができることを知っています。あなたが命をつないでここから出る唯一の希望です。あなたに書いているこの手紙は今回が最後かもしれません。
+    Flags: 0000000000
+  - Term: carta2
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - I have new information about what they want to do to us. I've heard several men talking by the window. I heard that they were planning new tortures for those who would resist the most. I remember hearing names like Franklin Williams, Alfred Campbell, Frank Edwards and Bernard Phillips. I'm not sure who they are but they're helping Mr. Hudson. It seems that they know each other very well. These names are probably important as to end this suffering and get them pay for it. I haven’t seen my son for over 3 months, this has become a nightmare. Please, hurry up.
+    - 'Ho nuove informazioni su ciò che ci vogliono fare. Ho sentito vari uomini parlare vicino alla finestra. Ho sentito che programmavano nuove torture per chi opponeva resistenza. Ricordo aver ascoltato nomi come Franklin Williams, Alfred Campbell, Frank Edwards e Bernard Phillips. Non so bene chi siano ma stanno aiutando il signor Hudson. Sembra che si conoscono molto bene. Sicuro che questi nomi sono importanti per porre fine a questa sofferenza e che paghino per tutto ciò. Sono più di 3 mesi che non vedo mio figlio, questo si è convertito in un incubo. Per favore, sbrigati. '
+    - Tengo nuevos datos sobre lo que nos quieren hacer. He oído a varios hombres hablando junto a la ventana. Escuché que planeaban nuevas torturas para los que más se resistieran. Recuerdo oír nombres como Franklin Williams, Alfred Campbell, Frank Edwards y Bernard Phillips. No sé muy bien quienes son pero están ayudando al Sr. Hudson. Parece que se conocen muy bien.  Estos nombres seguramente son importantes para poder terminar con este sufrimiento y que paguen por ello. Llevo sin ver a mi hijo más de 3 meses, esto se ha convertido ya en una pesadilla. Por favor, date prisa.
+    - J’ai des nouvelles à propos de ce qu’ils veulent nous faire. J’ai entendu plusieurs hommes parler près de la fenêtre. J’ai écouté qu’ils prévoyaient des tortures supplémentaires pour ceux qui résistent le plus. Je me souviens d’entendre des noms comme Franklin Williams, Alfred Campbell, Frank Edwards et Bernard Phillips. Je ne sais pas très bien de qui il s’agit, mais ce sont ceux qui aident M. Hudson. Il semble qu’ils se connaissent très bien. Ces noms sont certainement très importants pour pouvoir mettre fin à cette souffrance et qu’ils puissent payer pour cela. Je n’ai pas vu mon fils depuis plus de 3 mois, cette situation est devenue un vrai cauchemar. S’il vous plaît, dépêchez-vous.
+    - 私たちに何をしたいのかに関する新しい情報があります。私は数人の男が窓際で話しているのを聞きました。最も激しく抵抗する者に対する新たな拷問を計画していると聞きました。フランクリン・ウィリアムズ、アルフレッド・キャンベル、フランク・エドワーズ、バーナード・フィリップスという名前を聞いたのを覚えています。どういう人なのかはしりませんが、ハドソン氏を手伝っていて、お互いをよく知っているようです。この苦しみを終わらせ、彼らが悪業の報いを受けるためには重要な名前に違いありません。私は3か月以上も息子の顔を見ていません。このことがすでに悪夢となっています。急いでください。
+    Flags: 0000000000
+  - Term: carta3
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Hi, my father has been writing to you every night. I haven’t seen him for 3 months. I've finally been able to talk to him tonight. I think I'm the same age as you. I love my family very much and I don’t want them to keep doing this to them every day. My father's back is full of scars and my mom's face is full of bruises. My grandfather can’t move; he is very old and I don’t think he’ll endure any more suffering. I don’t know if tomorrow they’ll separate me from them again, so I’m asking you to please help us all. I love my family very much and I don’t want to be separated from them. I have seen other people die in front of me and I don’t want to go through that again. It's awful. Please, help us.
+    - 'Ciao, mio padre ti ha scritto ogni notte. Sono 3 mesi che non lo vedo ma finalmente ho potuto parlare con lui questa stessa notte. Credo di avere la tua stessa età. Voglio molto bene alla mia famiglia, non voglio che continuino a fargli questo ogni giorno. Mio padre ha la schiena piena di cicatrici e mia madre ha la faccia piena di lividi. Mio nonno non può muoversi, è anziano e non credo che possa sopportare altre sofferenze. Non so se domani mi separeranno di nuovo da loro, è per questo che ti chiedo, per favore, di aiutarci tutti. Amo la mia famiglia e non voglio che mi separino da loro. Ho visto altre persone morire davanti ai miei occhi e non voglio che succeda ancora. È terribile. Aiutaci, per favore.  '
+    - 'Hola, mi padre ha estado escribiéndote cada noche. Llevo 3 meses sin verlo. Por fin he podido hablar con él esta misma noche. Creo que tengo la misma edad que tú y quiero mucho a mi familia. No quiero que les sigan haciendo esto cada día. Mi padre lleva la espalda llena de cicatrices y mi mamá tiene la cara llena de moratones. Mi abuelo no puede moverse, es muy mayor y no creo que aguante más sufrimiento. No sé si mañana me volverán a separar de ellos, así que te pido por favor que nos ayudes a todos. Quiero mucho a mi familia y no deseo que me separen de ella. He visto como otras personas morían delante de mí y no quiero volver a pasar por eso. Es terrible. Ayúdanos, por favor.  '
+    - Bonjour, mon père vous a écrit tous les soirs. Il y a 3 mois que je ne le vois pas. J’ai enfin pu parler avec lui ce soir. Je crois que j’ai le même âge que vous et je tiens beaucoup à ma famille. Je ne veux pas qu’ils continuent à leur faire cela chaque jour. Mon père a le dos plein de cicatrices et ma mère a le visage couvert de bleus. Mon grand-père ne peut pas bouger, il est très âgé et je ne pense pas qu’il puisse supporter plus de souffrance. Il est possible que demain je sois de nouveau séparé d’eux. Donc, je vous demande s’il vous plaît de nous aider tous. J’aime ma famille et je ne veux pas me séparer d’elle. J’ai vu comment d’autres personnes mouraient en face de moi et je ne veux revivre ça. C'est terrible. Aidez-nous, s’il vous plaît.
+    - こんにちは、私の父は毎晩あなたに手紙を書いています。3か月も父の顔を見ていませんが、ついに今夜父と話すことができました。私はあなたと同い年だと思います。私は家族のことが大好きです。これ以上毎日のようにこのような仕打ちをしてほしくありません。父の背中は傷だらけで、母の顔はあざだらけです。祖父は年のために動くことができず、これ以上苦しみに耐えることはできないと思います。明日、再び家族と引き裂かれるかどうかわからないので、どうか私たち皆を助けてください。私は家族をとても愛しています。家族から引き裂かれるのは嫌です。目の前で何人もの人が死ぬのを見てきました。家族に同じことが起こってほしくありません。それはひどすぎます。どうか私たちを助けてください。
+    Flags: 0000000000
+  - Term: intro1
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - In the year 1830, Mr. Hudson was publicly known for possessing a large number of slaves for his cotton plantations. It is said that he tortured and raped a large part of his slaves, even provoking death, but he was never tried since he enjoyed great impunity thanks to important contacts he had in the government.
+    - Nel 1830, il signor Hudson era noto per possedere una grande quantità di schiavi per le sue piantagioni di cotone. Si dice che torturava e violentava la maggior parte dei suoi schiavi, fino a provocargli la morte, ma non venne mai processato, dato che godeva di una grande immunità grazie agli importanti contatti che aveva nel governo.
+    - En el año 1830, el Sr. Hudson fue conocido públicamente por poseer una gran cantidad de esclavos para sus plantaciones de algodón. Se dice que torturaba y violaba a gran parte de sus esclavos, incluso provocándoles la muerte, pero nunca fue juzgado ya que gozaba de una gran impunidad gracias a importantes contactos que tenía en el gobierno.
+    - Au cours de l’année 1830, M. Hudson était très connu pour avoir un grand nombre d’esclaves dans ses plantations de coton. Il était dit qu’il torturait et violait la plupart de ses esclaves et même leur causait la mort, mais il n’a jamais été jugé, car il jouissait d’une grande immunité grâce à ses contacts importants dans le gouvernement.
+    - 1830年、ハドソン氏は綿花栽培のプランテーションのために大勢の奴隷を所有していることが公に知られていました。大勢の奴隷を拷問し、暴行し、時には死に追いやっていましたが、政府の要人とコネがあったおかげで、一度も裁判にかけられることなく自由を謳歌していたといわれています。
+    Flags: 0000000000
+  - Term: intro2
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - 'James O''Connell, a daring American journalist, decides to investigate the mysterious case of the Hudson family. After several years of showing interest, finally in 1979 he finds important documents and decides to investigate it on his own since, unfortunately, his intention to take charge of the case counts on the disapproval of the editorial office. '
+    - James O'Connell, un audace giornalista statunitense, decide di investigare sul misterioso caso della famiglia Hudson. Dopo essersi interessato durante vari anni, finalmente nel 1979 trova degli importanti documenti e decide di indagare per conto proprio, dato che sfortunatamente aveva ricevuto numerosi dissensi da parte della redazione per occuparsi del caso.
+    - James O´Connell, un osado periodista estadounidense, decide investigar el misterioso caso de la familia Hudson. Después de varios años interesado en el caso, al fin en 1979 localiza importantes documentos y decide investigar por su cuenta, ya que desgraciadamente contaba con numerosas desaprobaciones por parte de la redacción para hacerse cargo del caso.
+    - James O´Connell, un journaliste américain audacieux, décide d’enquêter sur le mystérieux cas de la famille Hudson. Après plusieurs années d’intérêt, en 1979, il localise enfin d’importants documents et il décide d’enquêter par ses propres moyens puisque, malheureusement, son rédacteur en chef avait exprimé son désaccord à plusieurs fois concernant la prise en charge du cas.
+    - 向こう見ずなアメリカ人ジャーナリストのジェームズ・オコンネルはハドソン一家の謎の事件の調査を決意します。何年も関心を持ち続けた後、1979年、ついに重要な文書を突き止めました。残念なことにオコンネルが事件を担当することを編集部が何度も拒否したため、オコンネルは自分自身で調査することにしました。
+    Flags: 0000000000
+  - Term: intro3
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - O'Connell gets ready to find a solution, so he takes the documents he has been collecting during all this time, and he sets out to look for answers to the state of Louisiana, where a good friend of his lives.
+    - O'Connell si accinge a cercare una soluzione. Mette insieme i documenti che aveva raccolto durante tutto questo tempo e viaggia, in cerca di risposte, verso lo stato della Louisiana, dove risiede un suo buon amico.
+    - O´Connell se dispone a buscar una solución, así que recoge los documentos que fue recopilando durante todo este tiempo, y parte en busca de respuestas al estado de Luisiana, donde reside un buen amigo suyo.
+    - O´Connell se dispose à rechercher une solution. Donc, il recueille les documents qu’il a collectés pendant tout ce temps et il part à la recherche des réponses dans l’état de la Louisiane, où habite l’un de ses bons amis.
+    - オコンネルは解決策を探す準備をしました。それまでの間ずっと収集し続けてきた資料を携え、親友が暮らすルイジアナ州に答えを探しに行きました。
+    Flags: 0000000000
+  - Term: intro4
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Finally in Louisiana, his old friend Robert lends him his pick-up so that he can go to the Hudson family’s farm. It’s not an easy task to get to that place.
+    - Giunto in Louisiana, il suo vecchio amico Robert gli presta il suo furgone per raggiungere la tenuta della famiglia Hudson. Non è facile arrivare in quel luogo.
+    - Por fin en Luisiana, su viejo amigo Robert le presta su camioneta para desplazarse hasta la finca de la familia Hudson. No es tarea fácil llegar a ese lugar.
+    - Enfin, en Louisiane, son vieil ami Robert lui prête son camion pour se déplacer à la propriété de la famille Hudson. Il n’est pas facile de se rendre à cet endroit.
+    - ついにルイジア州についたオコンネルに旧友ロバートはトラックを貸し、ハドソン家の農場に移動します。農場にたどり着くのは容易ではありません。
+    Flags: 0000000000
+  - Term: intro5
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - In a very subtle way, journalist O'Connell gets access to the farm, which seems to be totally abandoned. He checks that it is indeed the exact place thanks to a photograph of the house he was carrying among his documents.
+    - In modo molto discreto, il giornalista O'Connell accede alla tenuta che sembra essere completamente abbandonata. Verifica che si tratta del luogo esatto grazie a una fotografia della casa che aveva tra i suoi documenti.
+    - De una forma muy sutil, el periodista O´Connell consigue acceder a la finca, la cual parece estar totalmente abandonada. Comprueba que efectivamente se trata del lugar exacto gracias a una fotografía de la vivienda que portaba entre sus documentos.
+    - D’une manière très subtile, le journaliste O´Connell accède à la propriété qui semble être complètement abandonnée. Il vérifie qu’il est en effet à l’endroit exact grâce à une photographie de la maison qu’il avait parmi ses documents.
+    - ジャーナリストのオコンネルは巧妙に農場にたどり着きました。農場は荒れ果てていましたが、自身の資料の中にあった家屋の写真のおかげでそれたまさに探していた場であることが確認できました。
+    Flags: 0000000000
+  - Term: resetgames
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Reset game
+    - Resetta il gioco
+    - Resetear juego
+    - Réinitialiser le jeu
+    - ゲームをリセットする
+    Flags: 0000000000
+  - Term: Start
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Start
+    - Inizio
+    - Comenzar
+    - Start
+    - スタート
+    Flags: 0000000000
+  - Term: Options
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Options
+    - Opzioni
+    - Opciones
+    - Options
+    - オプション
+    Flags: 0000000000
+  - Term: Atras
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Close
+    - vicino
+    - Cerrar
+    - Fermer
+    - 閉じる
+    Flags: 0000000000
+  - Term: Contact
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Contact
+    - contatto
+    - Contacto
+    - Contact
+    - 連絡先
+    Flags: 0000000000
+  - Term: SELECT LANGUAGE
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Select language
+    - Seleziona la lingua
+    - Seleccionar idioma
+    - Choisir la langue
+    - 言語を選択する
+    Flags: 0000000000
+  - Term: Continue
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Continue
+    - Continua
+    - Continuar
+    - Continuer
+    - 持続する
+    Flags: 0000000000
+  - Term: trozo_carta_2_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Piece of paper
+    - Pezzo di Carta
+    - Trozo de papel
+    - Un morceau de papier
+    - 紙きれ
+    Flags: 0000000000
+  - Term: trozo_carta_3_inventario
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Piece of paper
+    - Pezzo di Carta
+    - Trozo de papel
+    - Un morceau de papier
+    - 紙きれ
+    Flags: 0000000000
+  - Term: mastercarta
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - "Hi, my name is Emily. I'm 11. I am Benjamin Hudson's little daughter and I’m very scared. If you are reading this letter, I need your help, please. On my own I can’t do anything here and I fear that my father will hurt me. He has more than 25 slaves who are being treated in an inhumane way. I’ve seen it with my own eyes. I’ve collected letters from some slaves where they counted the atrocities they received. They were whipped every time they didn’t do their job properly, they were left without drinking water and they were locked in metal sheds where it was so hot and suffocating.\r\n\r\nI also remember some names that they wrote down in one of the letters that are missing. They said that a group of men were meeting up with my father to plan new tortures for the slaves. Those names were: Franklin Williams, Alfred Campbell, Frank Edwards and Bernard Phillips. All of them are my father's partners and members of the government.\r\n\r\nPlease, I need this letter to see the light to help people who are undergoing this daily torture, and that my father and the other members of the government pay for the barbarities they are doing to human beings.\r\n\r\nEmily\r\n"
+    - "Ciao, mi chiamo Emily, ho 11 anni. Sono la figlia minore di Benjamin Hudson e ho molta paura. Se stai leggendo questa lettera, per favore, ho bisogno del tuo aiuto. Da sola non posso fare nulla qui dentro e temo che mio padre mi faccia del male. Ha più di 25 schiavi che stanno ricevendo un tratto disumano. L'ho visto con i miei stessi occhi. Ho raccolto le lettere di alcuni schiavi che raccontavano le atrocità che sopportavano. Ricevevano frustate ogni volta che non facevano bene il proprio lavoro, venivano lasciati senz'acqua da bere e rinchiusi in casette di metallo dove faceva molto caldo.   Ricordo anche alcuni dei nomi che avevano scritto in una delle lettere che sono scomparse. \n\nRaccontavano che un gruppo di uomini si riuniva con mio padre per organizzare nuove torture per gli schiavi. I loro nomi erano: Franklin Williams, Alfred Campbell, Frank Edwards e Bernard Phillips. Ognuno di loro era collega di mio padre e membro del governo.   Per favore, ho bisogno che questa lettera veda la luce per aiutare le persone che stanno soffrendo quotidianamente queste torture e che mio padre e gli altri membri del governo paghino per le atrocità che stanno facendo a questi esseri umani.  \n\nFirmato, Emily "
+    - "Hola, me llamo Emily. Tengo 11 años. Soy la hija pequeña de Benjamin Hudson y tengo mucho miedo. Si estás leyendo esta carta, por favor, necesito tu ayuda. Yo sola no puedo hacer nada desde aquí y temo que mi padre me haga daño. Tiene más de 25 esclavos que están recibiendo un trato inhumano. Lo he visto con mis propios ojos. He recogido cartas de algunos esclavos donde contaban las barbaridades que les hacían; recibían latigazos cada vez que no hacían bien su trabajo, les dejaban sin beber agua y los encerraban en casetas metálicas donde hacía un calor sofocante.\r\n\r\nTambién recuerdo unos nombres que anotaron en una de las cartas que desaparecieron. Contaban que un grupo de hombres se reunían con mi padre para planear nuevas torturas para los esclavos. Esos nombres eran: Franklin Williams, Alfred Campbell, Frank Edwards y Bernard Phillips. Todos ellos compañeros de mi padre y miembros del gobierno.\r\n\r\nPor favor, necesito que esta carta vea la luz para ayudar a las personas que están sufriendo estas torturas diarias, y que mi padre y los otros miembros del gobierno paguen por las barbaridades que están haciendo con seres humanos.\r\n\nEmily\r\n"
+    - "Bonjour, je m’appelle Emily, j’ai 11 ans. Je suis la fille la plus petite de Benjamin Hudson et j’ai très peur. Si vous lisez cette lettre, s’il vous plaît, j’ai besoin de votre aide. Toute seule je ne peux rien faire d’ici et je crains que mon père puisse me faire du mal. Il a plus de 25 esclaves qui reçoivent un traitement inhumain. Je l’ai vu de mes propres yeux. J’ai recueilli les lettres de plusieurs esclaves où ils racontent les horreurs qu’ils supportent. Ils recevaient des coups de fouet chaque fois qu’ils ne faisaient pas bien leur travail, ils les laissaient sans eau potable et ils les confinaient dans des cabanes de métal où il faisait très chaud.\r\nJe me souviens aussi de certains noms qui ont été notés dans une des lettres qui ont disparu. Ils racontaient qu’un groupe d’hommes se réunissaient avec mon père pour planifier de nouvelles tortures pour les esclaves. Les noms étaient : Franklin Williams, Alfred Campbell, Frank Edwards et Bernard Phillips. Ils sont tous des collègues de mon père et des membres du gouvernement.\r\nS’il vous plaît, j’ai besoin que cette lettre voit la lumière pour aider les personnes qui souffrent de ces tortures quotidiennes et que mon père et les autres membres du gouvernement paient pour les choses terribles qu’ils font avec des êtres humains.\r\n\nEmily\r\n"
+    - "こんにちは、私の名前はエミリーです。年は11歳です。私はベンジャミン・ハドソンの末娘で、とてもおびえています。あなたがこの手紙を読んでいるなら、私を助けてください。私一人ではここでは何もできません。父が私を傷つけるのを恐れています。25人以上の奴隷が非人道的に扱われています。自分の目で見てきました。私は何人かの奴隷から手紙を受け取りました。手紙には奴隷たちが受けた残虐行為のことが書いてありました。奴隷は仕事がちゃんとできなければムチを打たれ、水を与えられずに放置され、灼熱の金属の小屋に閉じ込められていました。なくなった何通かの手紙にはいくつかの名前が書き留めてあったのを覚えています。男たちのグループが父の下に集まって奴隷の新しい拷問を計画していることが書かれていました。その名前は次の通りです。フランクリン・ウィリアムズ、アルフレッド・キャンベル、フランク・エドワーズ、バーナード・フィリップス。皆、父の仲間で政府関係者です。日々拷問に苦しんでいる人たちを救い出し、人間に対して残虐行為を行っている父や政府関係者が罪をあがなうにはこの手紙が公開されることが必要です。署名：\r\nエミリー \r\n"
+    Flags: 0000000000
+  - Term: tienes_pista
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - "You have\na new track!"
+    - "Ai una \nnuova pista!"
+    - "¡Tienes una \nnueva pista!"
+    - "Vous avez une\nnouvelle piste!"
+    - "あなたが持っている\r\n新しいトラック"
+    Flags: 0000000000
+  - Term: reseteando
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - resetting...
+    - reset...
+    - reseteando...
+    - réinitialisation...
+    - リセットする
+    Flags: 0000000000
+  - Term: resetcomplete
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Reset completed
+    - Ripristina completato
+    - Reseteo completado
+    - Reset terminé
+    - リセット完了
+    Flags: 0000000000
+  - Term: leer
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Read
+    - Leggere
+    - Leer
+    - Lire
+    - 読む
+    Flags: 0000000000
+  - Term: periodico
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    - 
+    - 
+    - 
+    - 
+    Languages_Touch:
+    - Discovered a case of extreme slavery that had hidden more than a century, thanks to a letter from a girl
+    - Scoperto un caso di estrema schiavitù che si era nascosto da più di un secolo, grazie a una lettera di una ragazza
+    - Descubierto un caso de extrema esclavitud que se había ocultado durante más de un siglo, gracias a una carta de una niña
+    - Découvert un cas d'esclavage extrême qui avait caché plus d'un siècle, grâce à une lettre d'une fille
+    - 少女からの手紙のおかげで、1世紀以上にわたって隠されていた極端な奴隷の事件が発見された
+    Flags: 0000000000
+  mLanguages:
+  - Name: English
+    Code: en
+    Flags: 0
+  - Name: Italian
+    Code: it
+    Flags: 0
+  - Name: Spanish
+    Code: es
+    Flags: 0
+  - Name: French
+    Code: fr
+    Flags: 0
+  - Name: Japanese
+    Code: ja
+    Flags: 0
+  CaseInsensitiveTerms: 0
+  Assets: []
+  NeverDestroy: 1
+  UserAgreesToHaveItOnTheScene: 0
+  UserAgreesToHaveItInsideThePluginsFolder: 0
+  OnMissingTranslation: 1
+  mTerm_AppName:
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1349938409615206}
+  m_IsPrefabParent: 1

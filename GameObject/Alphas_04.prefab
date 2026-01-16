@@ -1,0 +1,2480 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1712917364169617
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4928440945358635}
+  - component: {fileID: 114461595001163397}
+  m_Layer: 0
+  m_Name: Alphas_04
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4928440945358635
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1712917364169617}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114461595001163397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1712917364169617}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60f28a10f064b0573af11a2e931d98da, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  version: 3
+  materialIdsValid: 1
+  needMaterialInstance: 0
+  spriteDefinitions:
+  - name: llave_colgando
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 37, y: 80, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 37, y: 80, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -18, y: -40, z: 0}
+    - {x: 19, y: -40, z: 0}
+    - {x: -18, y: 40, z: 0}
+    - {x: 19, y: 40, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.52050877, y: 0.6103525}
+    - {x: 0.5566397, y: 0.6103525}
+    - {x: 0.52050877, y: 0.6884756}
+    - {x: 0.5566397, y: 0.6884756}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: cc5dc6f9aae92684e81c9c874fdf808d
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Lupa_mesa
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 47, y: 17, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 47, y: 17, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -23, y: -9, z: 0}
+    - {x: 24, y: -9, z: 0}
+    - {x: -23, y: 8, z: 0}
+    - {x: 24, y: 8, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.98144627, y: 0.026368164}
+    - {x: 0.98144627, y: 0.07226465}
+    - {x: 0.9980459, y: 0.026368164}
+    - {x: 0.9980459, y: 0.07226465}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: e3f0c5cd813fe214a9a00b2bc7a7f2f7
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Medallon_rojo_sub
+    boundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 16, y: 27, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 16, y: 27, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -8, y: -14, z: 0}
+    - {x: 8, y: -14, z: 0}
+    - {x: -8, y: 13, z: 0}
+    - {x: 8, y: 13, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.98144627, y: 0.085938476}
+    - {x: 0.99706936, y: 0.085938476}
+    - {x: 0.98144627, y: 0.11230371}
+    - {x: 0.99706936, y: 0.11230371}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: e3a14675a4003dd4a8d104522c4ead77
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Medallon_verde_sub
+    boundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 16, y: 27, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 16, y: 27, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -8, y: -14, z: 0}
+    - {x: 8, y: -14, z: 0}
+    - {x: -8, y: 13, z: 0}
+    - {x: 8, y: 13, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.98144627, y: 0.11230566}
+    - {x: 0.99706936, y: 0.11230566}
+    - {x: 0.98144627, y: 0.13867089}
+    - {x: 0.99706936, y: 0.13867089}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: c42628652fbcf98418f89e7e622f4206
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: boton_rojo
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 43, y: 43, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 43, y: 43, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -21, y: -22, z: 0}
+    - {x: 22, y: -22, z: 0}
+    - {x: -21, y: 21, z: 0}
+    - {x: 22, y: 21, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.45996192, y: 0.9550791}
+    - {x: 0.5019522, y: 0.9550791}
+    - {x: 0.45996192, y: 0.99706936}
+    - {x: 0.5019522, y: 0.99706936}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 0f3a6901cfba8b24b97b2867e65932ad
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Pieza
+    boundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 26, y: 37, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 26, y: 37, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -13, y: -19, z: 0}
+    - {x: 13, y: -19, z: 0}
+    - {x: -13, y: 18, z: 0}
+    - {x: 13, y: 18, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.43261817, y: 0.2548838}
+    - {x: 0.45800683, y: 0.2548838}
+    - {x: 0.43261817, y: 0.29101464}
+    - {x: 0.45800683, y: 0.29101464}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 79f9915ed6f5f124d9440071f4730e6c
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: solucion
+    boundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 14, y: 17, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 14, y: 17, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -7, y: -9, z: 0}
+    - {x: 7, y: -9, z: 0}
+    - {x: -7, y: 8, z: 0}
+    - {x: 7, y: 8, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.98144627, y: 0.0722666}
+    - {x: 0.98144627, y: 0.085936524}
+    - {x: 0.9980459, y: 0.0722666}
+    - {x: 0.9980459, y: 0.085936524}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 799e93bc8e14de640854b3fd46c9b516
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: sin solucionar
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 3, y: 18, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 3, y: 18, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -1, y: -9, z: 0}
+    - {x: 2, y: -9, z: 0}
+    - {x: -1, y: 9, z: 0}
+    - {x: 2, y: 9, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.98144627, y: 0.023438476}
+    - {x: 0.98144627, y: 0.026366211}
+    - {x: 0.9990225, y: 0.023438476}
+    - {x: 0.9990225, y: 0.026366211}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 91e38324a87e79d4c8f7aa3201d4c051
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: cajon abierto 2
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 81, y: 61, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 81, y: 61, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -40, y: -31, z: 0}
+    - {x: 41, y: -31, z: 0}
+    - {x: -40, y: 30, z: 0}
+    - {x: 41, y: 30, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.4580088, y: 0.28515723}
+    - {x: 0.5371084, y: 0.28515723}
+    - {x: 0.4580088, y: 0.34472558}
+    - {x: 0.5371084, y: 0.34472558}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: c126768f663189647be2aa62c3407fb8
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: pomo puerta
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 24, y: 18, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 24, y: 18, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -12, y: -9, z: 0}
+    - {x: 12, y: -9, z: 0}
+    - {x: -12, y: 9, z: 0}
+    - {x: 12, y: 9, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.98144627, y: 9.765625E-07}
+    - {x: 0.98144627, y: 0.023436524}
+    - {x: 0.9990225, y: 9.765625E-07}
+    - {x: 0.9990225, y: 0.023436524}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 3f3895c8de1a3e240be1df7e503b3db5
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: circulo verde
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 297, y: 297, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 297, y: 297, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -148, y: -149, z: 0}
+    - {x: 149, y: -149, z: 0}
+    - {x: -148, y: 148, z: 0}
+    - {x: 149, y: 148, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.14257911, y: 0.6113291}
+    - {x: 0.4326162, y: 0.6113291}
+    - {x: 0.14257911, y: 0.90136623}
+    - {x: 0.4326162, y: 0.90136623}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 5a5e70643f0a73742a111cd05ce2219a
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: circulo violeta
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 430, y: 430, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 430, y: 430, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -215, y: -215, z: 0}
+    - {x: 215, y: -215, z: 0}
+    - {x: -215, y: 215, z: 0}
+    - {x: 215, y: 215, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 9.765625E-07, y: 0.19140723}
+    - {x: 0.4199209, y: 0.19140723}
+    - {x: 9.765625E-07, y: 0.6113272}
+    - {x: 0.4199209, y: 0.6113272}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 533489d2a430e844fa354cbd6ec2f830
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: diamante azul
+    boundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 34, y: 35, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 34, y: 35, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -17, y: -18, z: 0}
+    - {x: 17, y: -18, z: 0}
+    - {x: -17, y: 17, z: 0}
+    - {x: 17, y: 17, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.5927744, y: 0.9414072}
+    - {x: 0.6259756, y: 0.9414072}
+    - {x: 0.5927744, y: 0.975585}
+    - {x: 0.6259756, y: 0.975585}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 6ff17af34249185489e3b3a9cc20d2b4
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: diamante verde
+    boundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 34, y: 35, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 34, y: 35, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -17, y: -18, z: 0}
+    - {x: 17, y: -18, z: 0}
+    - {x: -17, y: 17, z: 0}
+    - {x: 17, y: 17, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.6259775, y: 0.9414072}
+    - {x: 0.65917873, y: 0.9414072}
+    - {x: 0.6259775, y: 0.975585}
+    - {x: 0.65917873, y: 0.975585}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 4c0ab26d8dc27114d933f3f76f5970ca
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: diamante violeta
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 33, y: 35, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 33, y: 35, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -16, y: -18, z: 0}
+    - {x: 17, y: -18, z: 0}
+    - {x: -16, y: 17, z: 0}
+    - {x: 17, y: 17, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.7099619, y: 0.49023536}
+    - {x: 0.74218655, y: 0.49023536}
+    - {x: 0.7099619, y: 0.5244131}
+    - {x: 0.74218655, y: 0.5244131}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 2409ccfd062453943b53ec59255adad9
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha 1
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -51, y: -134, z: 0}
+    - {x: 52, y: -134, z: 0}
+    - {x: -51, y: 133, z: 0}
+    - {x: 52, y: 133, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.41992286, y: 0.3457041}
+    - {x: 0.52050686, y: 0.3457041}
+    - {x: 0.41992286, y: 0.60644436}
+    - {x: 0.52050686, y: 0.60644436}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 7ad28b91498b7034bba0ac4eba130b94
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha 2
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -51, y: -134, z: 0}
+    - {x: 52, y: -134, z: 0}
+    - {x: -51, y: 133, z: 0}
+    - {x: 52, y: 133, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.74218845, y: 0.31933692}
+    - {x: 0.8427725, y: 0.31933692}
+    - {x: 0.74218845, y: 0.5800772}
+    - {x: 0.8427725, y: 0.5800772}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: ead0b7c1fb699a7478a8c3114893e0ed
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha 3
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -51, y: -134, z: 0}
+    - {x: 52, y: -134, z: 0}
+    - {x: -51, y: 133, z: 0}
+    - {x: 52, y: 133, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.7099619, y: 0.5800791}
+    - {x: 0.7099619, y: 0.6806631}
+    - {x: 0.9707022, y: 0.5800791}
+    - {x: 0.9707022, y: 0.6806631}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 5a5e06263b3ff0e4d8eec7083c91cf73
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha 4
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -51, y: -134, z: 0}
+    - {x: 52, y: -134, z: 0}
+    - {x: -51, y: 133, z: 0}
+    - {x: 52, y: 133, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.45996192, y: 0.6943369}
+    - {x: 0.5605459, y: 0.6943369}
+    - {x: 0.45996192, y: 0.9550772}
+    - {x: 0.5605459, y: 0.9550772}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 9653d68a22f13144d8dac4e8b4d66eb2
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha 5
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -51, y: -134, z: 0}
+    - {x: 52, y: -134, z: 0}
+    - {x: -51, y: 133, z: 0}
+    - {x: 52, y: 133, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.5605478, y: 0.680665}
+    - {x: 0.66113186, y: 0.680665}
+    - {x: 0.5605478, y: 0.9414053}
+    - {x: 0.66113186, y: 0.9414053}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: ec6172eb4060406478b6033e104db1bc
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha 6
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -51, y: -134, z: 0}
+    - {x: 52, y: -134, z: 0}
+    - {x: -51, y: 133, z: 0}
+    - {x: 52, y: 133, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.66113377, y: 0.680665}
+    - {x: 0.7617178, y: 0.680665}
+    - {x: 0.66113377, y: 0.9414053}
+    - {x: 0.7617178, y: 0.9414053}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: f66a2ce53073f9141ab77c706503006a
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha 7
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -51, y: -134, z: 0}
+    - {x: 52, y: -134, z: 0}
+    - {x: -51, y: 133, z: 0}
+    - {x: 52, y: 133, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.7617197, y: 0.680665}
+    - {x: 0.86230373, y: 0.680665}
+    - {x: 0.7617197, y: 0.9414053}
+    - {x: 0.86230373, y: 0.9414053}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 6afb6407767174945b07109b6e1af1dc
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha 8
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 267, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -51, y: -134, z: 0}
+    - {x: 52, y: -134, z: 0}
+    - {x: -51, y: 133, z: 0}
+    - {x: 52, y: 133, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.86230564, y: 0.680665}
+    - {x: 0.9628897, y: 0.680665}
+    - {x: 0.86230564, y: 0.9414053}
+    - {x: 0.9628897, y: 0.9414053}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 18b77bdee9ef8f34abcc7117fa7ffb9d
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: pulsador
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 90, y: 90, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 90, y: 90, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -45, y: -45, z: 0}
+    - {x: 45, y: -45, z: 0}
+    - {x: -45, y: 45, z: 0}
+    - {x: 45, y: 45, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.43261817, y: 0.60644627}
+    - {x: 0.52050686, y: 0.60644627}
+    - {x: 0.43261817, y: 0.694335}
+    - {x: 0.52050686, y: 0.694335}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 24a2c140a9fc029498c559d1218233a2
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: resplandor azul
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 146, y: 310, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 146, y: 310, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -73, y: -155, z: 0}
+    - {x: 73, y: -155, z: 0}
+    - {x: -73, y: 155, z: 0}
+    - {x: 73, y: 155, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 9.765625E-07, y: 0.6113291}
+    - {x: 0.14257714, y: 0.6113291}
+    - {x: 9.765625E-07, y: 0.91406155}
+    - {x: 0.14257714, y: 0.91406155}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: eac7067ffa072e64e9faea175fcaae42
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: medallon azul
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 161, y: 101, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 161, y: 101, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -80, y: -51, z: 0}
+    - {x: 81, y: -51, z: 0}
+    - {x: -80, y: 50, z: 0}
+    - {x: 81, y: 50, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.20214942, y: 0.90136814}
+    - {x: 0.35937402, y: 0.90136814}
+    - {x: 0.20214942, y: 0.99999905}
+    - {x: 0.35937402, y: 0.99999905}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 290178a9ebea1294da86b384ffc74601
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: fichas_puzle_puerta_dormitorio_1
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 207, y: 82, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 207, y: 82, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -103, y: -41, z: 0}
+    - {x: 104, y: -41, z: 0}
+    - {x: -103, y: 41, z: 0}
+    - {x: 104, y: 41, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 9.765625E-07, y: 0.91406345}
+    - {x: 0.20214745, y: 0.91406345}
+    - {x: 9.765625E-07, y: 0.9941397}
+    - {x: 0.20214745, y: 0.9941397}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: cf9f40f34d6836e479f3e50859c349ed
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: compuerta_puzle_ abierta
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 882, y: 176, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 882, y: 176, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -441, y: -88, z: 0}
+    - {x: 441, y: -88, z: 0}
+    - {x: -441, y: 88, z: 0}
+    - {x: 441, y: 88, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 9.765625E-07, y: 9.765625E-07}
+    - {x: 0.8613272, y: 9.765625E-07}
+    - {x: 9.765625E-07, y: 0.17187402}
+    - {x: 0.8613272, y: 0.17187402}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 41b421aa7eae3ed40bc022c5c9d5f253
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Medallon_azul
+    boundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 16, y: 27, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 16, y: 27, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -8, y: -14, z: 0}
+    - {x: 8, y: -14, z: 0}
+    - {x: -8, y: 13, z: 0}
+    - {x: 8, y: 13, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.98144627, y: 0.13867286}
+    - {x: 0.99706936, y: 0.13867286}
+    - {x: 0.98144627, y: 0.16503808}
+    - {x: 0.99706936, y: 0.16503808}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 8547cef1029d849468996f4cf54e6b3e
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Medallin_azul_puzle
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 123, y: 194, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 123, y: 194, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -61, y: -97, z: 0}
+    - {x: 62, y: -97, z: 0}
+    - {x: -61, y: 97, z: 0}
+    - {x: 62, y: 97, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.8613291, y: 9.765625E-07}
+    - {x: 0.98144436, y: 9.765625E-07}
+    - {x: 0.8613291, y: 0.18945214}
+    - {x: 0.98144436, y: 0.18945214}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 37102a8ede4ad5249912190771c861b9
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: cajon abierto 3
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 93, y: 36, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 93, y: 36, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -46, y: -18, z: 0}
+    - {x: 47, y: -18, z: 0}
+    - {x: -46, y: 18, z: 0}
+    - {x: 47, y: 18, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.5019541, y: 0.9550791}
+    - {x: 0.5927725, y: 0.9550791}
+    - {x: 0.5019541, y: 0.9902334}
+    - {x: 0.5927725, y: 0.9902334}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 97c1066ae8211614c9ff6ed3945c7168
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: caja fuerte abierta
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 151, y: 107, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 151, y: 107, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -75, y: -54, z: 0}
+    - {x: 76, y: -54, z: 0}
+    - {x: -75, y: 53, z: 0}
+    - {x: 76, y: 53, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.743165, y: 0.17187598}
+    - {x: 0.743165, y: 0.31933495}
+    - {x: 0.8476553, y: 0.17187598}
+    - {x: 0.8476553, y: 0.31933495}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 0fdbdb51c517ec14580ee26c1ef904bb
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ganzua
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 53, y: 26, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 53, y: 26, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -26, y: -13, z: 0}
+    - {x: 27, y: -13, z: 0}
+    - {x: -26, y: 13, z: 0}
+    - {x: 27, y: 13, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.43261817, y: 0.20312598}
+    - {x: 0.43261817, y: 0.25488183}
+    - {x: 0.45800683, y: 0.20312598}
+    - {x: 0.45800683, y: 0.25488183}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 29ddbf03030aed747a5daabf37a75105
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: medallon amarillo caja fuerte
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 35, y: 30, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 35, y: 30, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -17, y: -15, z: 0}
+    - {x: 18, y: -15, z: 0}
+    - {x: -17, y: 15, z: 0}
+    - {x: 18, y: 15, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.7099619, y: 0.524415}
+    - {x: 0.7099619, y: 0.5585928}
+    - {x: 0.73925686, y: 0.524415}
+    - {x: 0.73925686, y: 0.5585928}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 6af1a76e53910d14284b62602207f595
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Medallon_amarillo
+    boundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 16, y: 27, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 16, y: 27, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -8, y: -14, z: 0}
+    - {x: 8, y: -14, z: 0}
+    - {x: -8, y: 13, z: 0}
+    - {x: 8, y: 13, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.98144627, y: 0.16504005}
+    - {x: 0.99706936, y: 0.16504005}
+    - {x: 0.98144627, y: 0.19140527}
+    - {x: 0.99706936, y: 0.19140527}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: f39680c58d4479a498e3ec507c064ec1
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Medallin_amarillo_puzle
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 123, y: 194, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 123, y: 194, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -61, y: -97, z: 0}
+    - {x: 62, y: -97, z: 0}
+    - {x: -61, y: 97, z: 0}
+    - {x: 62, y: 97, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.52050877, y: 0.49023536}
+    - {x: 0.52050877, y: 0.6103506}
+    - {x: 0.70996, y: 0.49023536}
+    - {x: 0.70996, y: 0.6103506}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 3e270e2eaeaa41f4bb6accbaf3b20b7a
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: fichas huecos
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 210, y: 210, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 210, y: 210, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -105, y: -105, z: 0}
+    - {x: 105, y: -105, z: 0}
+    - {x: -105, y: 105, z: 0}
+    - {x: 105, y: 105, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.5371103, y: 0.28515723}
+    - {x: 0.74218655, y: 0.28515723}
+    - {x: 0.5371103, y: 0.4902334}
+    - {x: 0.74218655, y: 0.4902334}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: e3b41e57cd52d7144b1d657956f03d1e
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha antifaz
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 68, y: 72, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 68, y: 72, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -34, y: -36, z: 0}
+    - {x: 34, y: -36, z: 0}
+    - {x: -34, y: 36, z: 0}
+    - {x: 34, y: 36, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.5566416, y: 0.6103525}
+    - {x: 0.6230459, y: 0.6103525}
+    - {x: 0.5566416, y: 0.6806631}
+    - {x: 0.6230459, y: 0.6806631}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 8ab13561f1481d54c89938ce696103b0
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha arbol
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 67, y: 72, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 67, y: 72, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -33, y: -36, z: 0}
+    - {x: 34, y: -36, z: 0}
+    - {x: -33, y: 36, z: 0}
+    - {x: 34, y: 36, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.6230478, y: 0.6103525}
+    - {x: 0.6884756, y: 0.6103525}
+    - {x: 0.6230478, y: 0.6806631}
+    - {x: 0.6884756, y: 0.6806631}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 3033aeecb3bc4244f99cb9778ca7ce8b
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha insecto
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 67, y: 71, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 67, y: 71, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -33, y: -36, z: 0}
+    - {x: 34, y: -36, z: 0}
+    - {x: -33, y: 35, z: 0}
+    - {x: 34, y: 35, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.9130869, y: 0.3457041}
+    - {x: 0.9130869, y: 0.41113183}
+    - {x: 0.9824209, y: 0.3457041}
+    - {x: 0.9824209, y: 0.41113183}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: c09851ca9f794eb40b6df6dc0eb3d69b
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha pajaro
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 67, y: 71, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 67, y: 71, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -33, y: -36, z: 0}
+    - {x: 34, y: -36, z: 0}
+    - {x: -33, y: 35, z: 0}
+    - {x: 34, y: 35, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.8427744, y: 0.4111338}
+    - {x: 0.8427744, y: 0.47656152}
+    - {x: 0.9121084, y: 0.4111338}
+    - {x: 0.9121084, y: 0.47656152}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 914ea182e55f5c14ca8218a4d4ae3cfa
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha reloj
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 67, y: 71, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 67, y: 71, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -33, y: -36, z: 0}
+    - {x: 34, y: -36, z: 0}
+    - {x: -33, y: 35, z: 0}
+    - {x: 34, y: 35, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.9121103, y: 0.4111338}
+    - {x: 0.9121103, y: 0.47656152}
+    - {x: 0.98144436, y: 0.4111338}
+    - {x: 0.98144436, y: 0.47656152}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: b94776a63b881b1438ce0e9050fe3bfd
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha sapo
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 67, y: 72, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 67, y: 72, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -33, y: -36, z: 0}
+    - {x: 34, y: -36, z: 0}
+    - {x: -33, y: 36, z: 0}
+    - {x: 34, y: 36, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.8427744, y: 0.3457041}
+    - {x: 0.8427744, y: 0.41113183}
+    - {x: 0.913085, y: 0.3457041}
+    - {x: 0.913085, y: 0.41113183}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: fa06a450808d7594ab041f14212b22b5
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha triciclo
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 67, y: 71, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 67, y: 71, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -33, y: -36, z: 0}
+    - {x: 34, y: -36, z: 0}
+    - {x: -33, y: 35, z: 0}
+    - {x: 34, y: 35, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.8427744, y: 0.47656348}
+    - {x: 0.9082022, y: 0.47656348}
+    - {x: 0.8427744, y: 0.5458975}
+    - {x: 0.9082022, y: 0.5458975}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: e26018001ff0aa34bb050707d1f589f8
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: ficha sol
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 67, y: 71, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 67, y: 71, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -33, y: -36, z: 0}
+    - {x: 34, y: -36, z: 0}
+    - {x: -33, y: 35, z: 0}
+    - {x: 34, y: 35, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.9082041, y: 0.47656348}
+    - {x: 0.9082041, y: 0.54199123}
+    - {x: 0.9775381, y: 0.47656348}
+    - {x: 0.9775381, y: 0.54199123}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: ca03a323128a0704bb1919818834f6be
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: boton
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 38, y: 38, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 38, y: 38, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -19, y: -19, z: 0}
+    - {x: 19, y: -19, z: 0}
+    - {x: -19, y: 19, z: 0}
+    - {x: 19, y: 19, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.41992286, y: 0.2910166}
+    - {x: 0.45703027, y: 0.2910166}
+    - {x: 0.41992286, y: 0.32812402}
+    - {x: 0.45703027, y: 0.32812402}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 81a241fba7fc0e94dbf3410280cd52ad
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Puerta abierta 3
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 153, y: 158, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 153, y: 158, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -76, y: -79, z: 0}
+    - {x: 77, y: -79, z: 0}
+    - {x: -76, y: 79, z: 0}
+    - {x: 77, y: 79, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.8476572, y: 0.19140723}
+    - {x: 0.99706936, y: 0.19140723}
+    - {x: 0.8476572, y: 0.34570214}
+    - {x: 0.99706936, y: 0.34570214}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 9391a4ce2c3584b47be6c3e0c8478bab
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: trozo carta
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 97, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 103, y: 97, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -51, y: -49, z: 0}
+    - {x: 52, y: -49, z: 0}
+    - {x: -51, y: 48, z: 0}
+    - {x: 52, y: 48, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.35937598, y: 0.90136814}
+    - {x: 0.45995995, y: 0.90136814}
+    - {x: 0.35937598, y: 0.9960928}
+    - {x: 0.45995995, y: 0.9960928}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 6bfd07f02507a6747b555c67f4b52c6b
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: puzle armario
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 39, y: 32, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 39, y: 32, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -19, y: -16, z: 0}
+    - {x: 20, y: -16, z: 0}
+    - {x: -19, y: 16, z: 0}
+    - {x: 20, y: 16, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.41992286, y: 0.17187598}
+    - {x: 0.45800683, y: 0.17187598}
+    - {x: 0.41992286, y: 0.20312402}
+    - {x: 0.45800683, y: 0.20312402}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 17aa429809009a642b40501122a0c7d2
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Puerta armario abierta
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 116, y: 290, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 116, y: 290, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -58, y: -145, z: 0}
+    - {x: 58, y: -145, z: 0}
+    - {x: -58, y: 145, z: 0}
+    - {x: 58, y: 145, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.45996192, y: 0.17187598}
+    - {x: 0.45996192, y: 0.28515527}
+    - {x: 0.7431631, y: 0.17187598}
+    - {x: 0.7431631, y: 0.28515527}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+    materialId: 0
+    materialIndexData:
+    sourceTextureGUID: 39a1183e14906ee44a8d117e1a3f135e
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  premultipliedAlpha: 0
+  material: {fileID: 0}
+  materials:
+  - {fileID: 2100000, guid: 06e972d6566c06d4b941845d4c0b9eed, type: 2}
+  textures:
+  - {fileID: 2800000, guid: b55b6245c3e759a42820bc996d6a9061, type: 3}
+  pngTextures: []
+  materialPngTextureId: 00000000
+  textureFilterMode: 1
+  textureMipMaps: 0
+  allowMultipleAtlases: 0
+  spriteCollectionGUID: 854c9512b3fe3c648a2595bb07c4626a
+  spriteCollectionName: Alphas_04
+  assetName:
+  loadable: 0
+  invOrthoSize: 2
+  halfTargetHeight: 0.5
+  buildKey: 1959899684
+  dataGuid: 92ab02e9f22c79148a04a9601dc0c410
+  managedSpriteCollection: 0
+  hasPlatformData: 0
+  spriteCollectionPlatforms: []
+  spriteCollectionPlatformGUIDs: []
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1712917364169617}
+  m_IsPrefabParent: 1

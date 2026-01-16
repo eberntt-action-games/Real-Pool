@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2019389346, guid: dbe2c523d56dc0603989062641510003, type: 3}
+  m_Name: DropCap Numbers
+  m_EditorClassIdentifier:
+  hashCode: 874831499
+  material: {fileID: 2100000, guid: 33b4d51ffc9912547b7ea24967846740, type: 2}
+  materialHashCode: 0
+  spriteSheet: {fileID: 2800000, guid: c14c36ac5c6c82d4b8ee6ab62cefd313, type: 3}
+  spriteInfoList:
+  - id: 0
+    x: 0
+    y: 384
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 1
+    name: 03A5
+    hashCode: 1673815
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: 2be5ca241bb662b499b80d1415730b64, type: 2}
+  - id: 1
+    x: 128
+    y: 384
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 1
+    name: 1
+    hashCode: 49
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: 648b2e1274d89d14cb33d17fb87f48f1, type: 2}
+  - id: 2
+    x: 256
+    y: 384
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 1
+    name: 2
+    hashCode: 50
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: a71370a550a4d29429715de1a78ced0d, type: 2}
+  - id: 3
+    x: 384
+    y: 384
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 1
+    name: 3
+    hashCode: 51
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: 56c4be30ac5fe854eadea17714ce9051, type: 2}
+  - id: 4
+    x: 0
+    y: 256
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 1
+    name: 4
+    hashCode: 52
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: 1dcb9698189de1246ac99feb080b785b, type: 2}
+  - id: 5
+    x: 128
+    y: 256
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 1
+    name: 5
+    hashCode: 53
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: 055fc59e5cc709c48bc30cea4bee9067, type: 2}
+  - id: 6
+    x: 256
+    y: 256
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 1
+    name: 6
+    hashCode: 54
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: 356c852617788cb48b33d2ce60732bb5, type: 2}
+  - id: 7
+    x: 384
+    y: 256
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 1
+    name: 7
+    hashCode: 55
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: 6e352309fb1bede4f91bfd90aae93062, type: 2}
+  - id: 8
+    x: 0
+    y: 128
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 1
+    name: 8
+    hashCode: 56
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: dba2f648ff1fe504e86a3ccd607d6a4d, type: 2}
+  - id: 9
+    x: 128
+    y: 128
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 1
+    name: 9
+    hashCode: 57
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: ce5b07ce7d7434f46991c8c6adf453d3, type: 2}
+  - id: 10
+    x: 0
+    y: 384
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 112.25
+    xAdvance: 128
+    scale: 2.2
+    name: 0-Large
+    hashCode: 1182309024
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: 2be5ca241bb662b499b80d1415730b64, type: 2}
+  - id: 11
+    x: 128
+    y: 384
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 47.5
+    xAdvance: 128
+    scale: 2.2
+    name: 1-Large
+    hashCode: 451176033
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: 648b2e1274d89d14cb33d17fb87f48f1, type: 2}
+  - id: 12
+    x: 256
+    y: 384
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 47.5
+    xAdvance: 128
+    scale: 2.2
+    name: 2-Large
+    hashCode: -534322270
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: a71370a550a4d29429715de1a78ced0d, type: 2}
+  - id: 13
+    x: 384
+    y: 384
+    width: 128
+    height: 128
+    xOffset: 2.9
+    yOffset: 47.5
+    xAdvance: 128
+    scale: 2.2
+    name: 3-Large
+    hashCode: -1265455261
+    unicode: 0
+    pivot: {x: -64, y: 64}
+    sprite: {fileID: 21300000, guid: 56c4be30ac5fe854eadea17714ce9051, type: 2}
+  fallbackSpriteAssets: []

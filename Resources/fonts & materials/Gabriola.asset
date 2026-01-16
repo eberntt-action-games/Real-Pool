@@ -1,0 +1,961 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -667331979, guid: dbe2c523d56dc0603989062641510003, type: 3}
+  m_Name: Gabriola
+  m_EditorClassIdentifier:
+  hashCode: -1371174147
+  material: {fileID: 2100000, guid: 8f354b250d736cc46a85f1749825a213, type: 2}
+  materialHashCode: -1319549738
+  fontAssetType: 2
+  m_fontInfo:
+    Name: Gabriola
+    PointSize: 91
+    Scale: 1
+    CharacterCount: 97
+    LineHeight: 155
+    Baseline: 0
+    Ascender: 62
+    CapHeight: 51
+    Descender: -29
+    CenterLine: 0
+    SuperscriptOffset: 62
+    SubscriptOffset: -7.775879
+    SubSize: 0.5
+    Underline: -7.775879
+    UnderlineThickness: 3.1103516
+    strikethrough: 12
+    strikethroughThickness: 3.1103516
+    TabWidth: 150
+    Padding: 5
+    AtlasWidth: 512
+    AtlasHeight: 512
+  atlas: {fileID: 2800000, guid: dd3f690669194f34787623c586b175ce, type: 3}
+  m_glyphInfoList:
+  - id: 32
+    x: 5
+    y: 507
+    width: 15
+    height: 91
+    xOffset: 0
+    yOffset: 62
+    xAdvance: 15
+    scale: 1
+  - id: 33
+    x: 371
+    y: 219
+    width: 10
+    height: 53
+    xOffset: 6
+    yOffset: 51
+    xAdvance: 20
+    scale: 1
+  - id: 34
+    x: 391
+    y: 253
+    width: 16
+    height: 21
+    xOffset: 5
+    yOffset: 53
+    xAdvance: 23
+    scale: 1
+  - id: 35
+    x: 442
+    y: 361
+    width: 35
+    height: 42
+    xOffset: 1
+    yOffset: 40
+    xAdvance: 37
+    scale: 1
+  - id: 36
+    x: 102
+    y: 184
+    width: 32
+    height: 59
+    xOffset: 1
+    yOffset: 52
+    xAdvance: 34
+    scale: 1
+  - id: 37
+    x: 5
+    y: 5
+    width: 61
+    height: 59
+    xOffset: 2
+    yOffset: 54
+    xAdvance: 65
+    scale: 1
+  - id: 38
+    x: 188
+    y: 387
+    width: 49
+    height: 54
+    xOffset: 3
+    yOffset: 51
+    xAdvance: 48
+    scale: 1
+  - id: 39
+    x: 418
+    y: 272
+    width: 6
+    height: 21
+    xOffset: 5
+    yOffset: 53
+    xAdvance: 13
+    scale: 1
+  - id: 40
+    x: 5
+    y: 159
+    width: 19
+    height: 77
+    xOffset: 4
+    yOffset: 60
+    xAdvance: 22
+    scale: 1
+  - id: 41
+    x: 19
+    y: 251
+    width: 19
+    height: 77
+    xOffset: 0
+    yOffset: 60
+    xAdvance: 22
+    scale: 1
+  - id: 42
+    x: 155
+    y: 343
+    width: 23
+    height: 24
+    xOffset: 1
+    yOffset: 52
+    xAdvance: 24
+    scale: 1
+  - id: 43
+    x: 458
+    y: 169
+    width: 31
+    height: 31
+    xOffset: 2
+    yOffset: 30
+    xAdvance: 35
+    scale: 1
+  - id: 44
+    x: 391
+    y: 222
+    width: 12
+    height: 21
+    xOffset: 1
+    yOffset: 8
+    xAdvance: 14
+    scale: 1
+  - id: 45
+    x: 74
+    y: 253
+    width: 20
+    height: 5
+    xOffset: 1
+    yOffset: 18
+    xAdvance: 22
+    scale: 1
+  - id: 46
+    x: 104
+    y: 341
+    width: 8
+    height: 9
+    xOffset: 4
+    yOffset: 7
+    xAdvance: 14
+    scale: 1
+  - id: 47
+    x: 64
+    y: 359
+    width: 22
+    height: 63
+    xOffset: 2
+    yOffset: 53
+    xAdvance: 24
+    scale: 1
+  - id: 48
+    x: 396
+    y: 346
+    width: 32
+    height: 35
+    xOffset: 2
+    yOffset: 32
+    xAdvance: 36
+    scale: 1
+  - id: 49
+    x: 487
+    y: 359
+    width: 17
+    height: 34
+    xOffset: -1
+    yOffset: 32
+    xAdvance: 20
+    scale: 1
+  - id: 50
+    x: 480
+    y: 315
+    width: 27
+    height: 34
+    xOffset: 1
+    yOffset: 32
+    xAdvance: 29
+    scale: 1
+  - id: 51
+    x: 344
+    y: 32
+    width: 29
+    height: 50
+    xOffset: -1
+    yOffset: 32
+    xAdvance: 30
+    scale: 1
+  - id: 52
+    x: 335
+    y: 92
+    width: 35
+    height: 53
+    xOffset: 0
+    yOffset: 36
+    xAdvance: 36
+    scale: 1
+  - id: 53
+    x: 477
+    y: 457
+    width: 30
+    height: 50
+    xOffset: -1
+    yOffset: 32
+    xAdvance: 31
+    scale: 1
+  - id: 54
+    x: 436
+    y: 457
+    width: 31
+    height: 50
+    xOffset: 3
+    yOffset: 47
+    xAdvance: 36
+    scale: 1
+  - id: 55
+    x: 438
+    y: 302
+    width: 32
+    height: 49
+    xOffset: 2
+    yOffset: 31
+    xAdvance: 34
+    scale: 1
+  - id: 56
+    x: 476
+    y: 210
+    width: 31
+    height: 50
+    xOffset: 2
+    yOffset: 47
+    xAdvance: 34
+    scale: 1
+  - id: 57
+    x: 417
+    y: 197
+    width: 31
+    height: 50
+    xOffset: 2
+    yOffset: 32
+    xAdvance: 36
+    scale: 1
+  - id: 58
+    x: 418
+    y: 303
+    width: 9
+    height: 33
+    xOffset: 5
+    yOffset: 31
+    xAdvance: 15
+    scale: 1
+  - id: 59
+    x: 493
+    y: 403
+    width: 12
+    height: 44
+    xOffset: 2
+    yOffset: 31
+    xAdvance: 15
+    scale: 1
+  - id: 60
+    x: 419
+    y: 69
+    width: 31
+    height: 30
+    xOffset: 2
+    yOffset: 30
+    xAdvance: 35
+    scale: 1
+  - id: 61
+    x: 344
+    y: 7
+    width: 31
+    height: 15
+    xOffset: 2
+    yOffset: 22
+    xAdvance: 35
+    scale: 1
+  - id: 62
+    x: 460
+    y: 88
+    width: 31
+    height: 30
+    xOffset: 2
+    yOffset: 30
+    xAdvance: 35
+    scale: 1
+  - id: 63
+    x: 285
+    y: 453
+    width: 27
+    height: 54
+    xOffset: 3
+    yOffset: 52
+    xAdvance: 32
+    scale: 1
+  - id: 64
+    x: 98
+    y: 270
+    width: 55
+    height: 60
+    xOffset: 3
+    yOffset: 43
+    xAdvance: 61
+    scale: 1
+  - id: 65
+    x: 230
+    y: 216
+    width: 50
+    height: 53
+    xOffset: -2
+    yOffset: 51
+    xAdvance: 45
+    scale: 1
+  - id: 66
+    x: 295
+    y: 155
+    width: 38
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 40
+    scale: 1
+  - id: 67
+    x: 188
+    y: 139
+    width: 40
+    height: 55
+    xOffset: 2
+    yOffset: 52
+    xAdvance: 44
+    scale: 1
+  - id: 68
+    x: 272
+    y: 281
+    width: 47
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 49
+    scale: 1
+  - id: 69
+    x: 238
+    y: 453
+    width: 37
+    height: 54
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 38
+    scale: 1
+  - id: 70
+    x: 343
+    y: 155
+    width: 35
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 35
+    scale: 1
+  - id: 71
+    x: 156
+    y: 53
+    width: 41
+    height: 55
+    xOffset: 2
+    yOffset: 52
+    xAdvance: 45
+    scale: 1
+  - id: 72
+    x: 322
+    y: 454
+    width: 52
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 50
+    scale: 1
+  - id: 73
+    x: 346
+    y: 219
+    width: 15
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 19
+    scale: 1
+  - id: 74
+    x: 60
+    y: 83
+    width: 29
+    height: 73
+    xOffset: -14
+    yOffset: 51
+    xAdvance: 19
+    scale: 1
+  - id: 75
+    x: 290
+    y: 218
+    width: 46
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 43
+    scale: 1
+  - id: 76
+    x: 247
+    y: 389
+    width: 37
+    height: 54
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 36
+    scale: 1
+  - id: 77
+    x: 294
+    y: 390
+    width: 60
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 58
+    scale: 1
+  - id: 78
+    x: 238
+    y: 153
+    width: 47
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 48
+    scale: 1
+  - id: 79
+    x: 163
+    y: 278
+    width: 44
+    height: 55
+    xOffset: 2
+    yOffset: 52
+    xAdvance: 48
+    scale: 1
+  - id: 80
+    x: 297
+    y: 27
+    width: 37
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 37
+    scale: 1
+  - id: 81
+    x: 5
+    y: 432
+    width: 84
+    height: 75
+    xOffset: 2
+    yOffset: 52
+    xAdvance: 48
+    scale: 1
+  - id: 82
+    x: 329
+    y: 282
+    width: 46
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 42
+    scale: 1
+  - id: 83
+    x: 190
+    y: 213
+    width: 30
+    height: 55
+    xOffset: 1
+    yOffset: 52
+    xAdvance: 32
+    scale: 1
+  - id: 84
+    x: 285
+    y: 90
+    width: 40
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 37
+    scale: 1
+  - id: 85
+    x: 235
+    y: 11
+    width: 52
+    height: 54
+    xOffset: 1
+    yOffset: 51
+    xAdvance: 51
+    scale: 1
+  - id: 86
+    x: 217
+    y: 279
+    width: 45
+    height: 54
+    xOffset: -3
+    yOffset: 52
+    xAdvance: 41
+    scale: 1
+  - id: 87
+    x: 207
+    y: 75
+    width: 68
+    height: 54
+    xOffset: -3
+    yOffset: 52
+    xAdvance: 64
+    scale: 1
+  - id: 88
+    x: 364
+    y: 391
+    width: 44
+    height: 53
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 43
+    scale: 1
+  - id: 89
+    x: 384
+    y: 454
+    width: 42
+    height: 53
+    xOffset: -3
+    yOffset: 51
+    xAdvance: 37
+    scale: 1
+  - id: 90
+    x: 189
+    y: 453
+    width: 39
+    height: 54
+    xOffset: 0
+    yOffset: 51
+    xAdvance: 40
+    scale: 1
+  - id: 91
+    x: 35
+    y: 81
+    width: 15
+    height: 75
+    xOffset: 7
+    yOffset: 59
+    xAdvance: 24
+    scale: 1
+  - id: 92
+    x: 123
+    y: 24
+    width: 23
+    height: 63
+    xOffset: 1
+    yOffset: 53
+    xAdvance: 24
+    scale: 1
+  - id: 93
+    x: 48
+    y: 253
+    width: 16
+    height: 75
+    xOffset: 2
+    yOffset: 59
+    xAdvance: 24
+    scale: 1
+  - id: 94
+    x: 458
+    y: 128
+    width: 31
+    height: 31
+    xOffset: 1
+    yOffset: 51
+    xAdvance: 33
+    scale: 1
+  - id: 95
+    x: 122
+    y: 344
+    width: 23
+    height: 6
+    xOffset: -3
+    yOffset: -6
+    xAdvance: 14
+    scale: 1
+  - id: 96
+    x: 156
+    y: 24
+    width: 12
+    height: 19
+    xOffset: 4
+    yOffset: 52
+    xAdvance: 17
+    scale: 1
+  - id: 97
+    x: 353
+    y: 345
+    width: 33
+    height: 35
+    xOffset: 2
+    yOffset: 32
+    xAdvance: 32
+    scale: 1
+  - id: 98
+    x: 99
+    y: 97
+    width: 32
+    height: 63
+    xOffset: 2
+    yOffset: 60
+    xAdvance: 36
+    scale: 1
+  - id: 99
+    x: 480
+    y: 270
+    width: 26
+    height: 35
+    xOffset: 2
+    yOffset: 32
+    xAdvance: 27
+    scale: 1
+  - id: 100
+    x: 76
+    y: 10
+    width: 37
+    height: 63
+    xOffset: 2
+    yOffset: 60
+    xAdvance: 38
+    scale: 1
+  - id: 101
+    x: 385
+    y: 20
+    width: 25
+    height: 35
+    xOffset: 2
+    yOffset: 32
+    xAdvance: 28
+    scale: 1
+  - id: 102
+    x: 5
+    y: 338
+    width: 49
+    height: 84
+    xOffset: -15
+    yOffset: 60
+    xAdvance: 21
+    scale: 1
+  - id: 103
+    x: 141
+    y: 377
+    width: 37
+    height: 58
+    xOffset: -2
+    yOffset: 34
+    xAdvance: 34
+    scale: 1
+  - id: 104
+    x: 96
+    y: 360
+    width: 35
+    height: 62
+    xOffset: 4
+    yOffset: 60
+    xAdvance: 37
+    scale: 1
+  - id: 105
+    x: 418
+    y: 393
+    width: 14
+    height: 51
+    xOffset: 5
+    yOffset: 49
+    xAdvance: 17
+    scale: 1
+  - id: 106
+    x: 64
+    y: 170
+    width: 28
+    height: 73
+    xOffset: -15
+    yOffset: 49
+    xAdvance: 16
+    scale: 1
+  - id: 107
+    x: 99
+    y: 445
+    width: 33
+    height: 62
+    xOffset: 4
+    yOffset: 60
+    xAdvance: 35
+    scale: 1
+  - id: 108
+    x: 74
+    y: 268
+    width: 14
+    height: 62
+    xOffset: 5
+    yOffset: 60
+    xAdvance: 17
+    scale: 1
+  - id: 109
+    x: 188
+    y: 343
+    width: 58
+    height: 34
+    xOffset: -1
+    yOffset: 32
+    xAdvance: 56
+    scale: 1
+  - id: 110
+    x: 442
+    y: 413
+    width: 41
+    height: 34
+    xOffset: -1
+    yOffset: 32
+    xAdvance: 39
+    scale: 1
+  - id: 111
+    x: 380
+    y: 110
+    width: 29
+    height: 35
+    xOffset: 2
+    yOffset: 32
+    xAdvance: 32
+    scale: 1
+  - id: 112
+    x: 142
+    y: 451
+    width: 37
+    height: 56
+    xOffset: -1
+    yOffset: 32
+    xAdvance: 37
+    scale: 1
+  - id: 113
+    x: 141
+    y: 118
+    width: 37
+    height: 56
+    xOffset: 2
+    yOffset: 32
+    xAdvance: 35
+    scale: 1
+  - id: 114
+    x: 419
+    y: 153
+    width: 29
+    height: 34
+    xOffset: 0
+    yOffset: 32
+    xAdvance: 26
+    scale: 1
+  - id: 115
+    x: 385
+    y: 65
+    width: 24
+    height: 35
+    xOffset: 1
+    yOffset: 32
+    xAdvance: 26
+    scale: 1
+  - id: 116
+    x: 385
+    y: 284
+    width: 23
+    height: 51
+    xOffset: 0
+    yOffset: 48
+    xAdvance: 22
+    scale: 1
+  - id: 117
+    x: 256
+    y: 344
+    width: 41
+    height: 35
+    xOffset: -1
+    yOffset: 32
+    xAdvance: 37
+    scale: 1
+  - id: 118
+    x: 434
+    y: 257
+    width: 32
+    height: 35
+    xOffset: -3
+    yOffset: 32
+    xAdvance: 29
+    scale: 1
+  - id: 119
+    x: 178
+    y: 8
+    width: 47
+    height: 35
+    xOffset: -3
+    yOffset: 32
+    xAdvance: 44
+    scale: 1
+  - id: 120
+    x: 307
+    y: 345
+    width: 36
+    height: 35
+    xOffset: -1
+    yOffset: 32
+    xAdvance: 35
+    scale: 1
+  - id: 121
+    x: 144
+    y: 204
+    width: 36
+    height: 56
+    xOffset: -4
+    yOffset: 32
+    xAdvance: 30
+    scale: 1
+  - id: 122
+    x: 419
+    y: 109
+    width: 29
+    height: 34
+    xOffset: 1
+    yOffset: 31
+    xAdvance: 30
+    scale: 1
+  - id: 123
+    x: 5
+    y: 74
+    width: 20
+    height: 75
+    xOffset: 3
+    yOffset: 59
+    xAdvance: 24
+    scale: 1
+  - id: 124
+    x: 5
+    y: 246
+    width: 4
+    height: 82
+    xOffset: 11
+    yOffset: 59
+    xAdvance: 25
+    scale: 1
+  - id: 125
+    x: 34
+    y: 166
+    width: 20
+    height: 75
+    xOffset: 2
+    yOffset: 59
+    xAdvance: 24
+    scale: 1
+  - id: 126
+    x: 64
+    y: 340
+    width: 30
+    height: 9
+    xOffset: 2
+    yOffset: 20
+    xAdvance: 33
+    scale: 1
+  - id: 160
+    x: 5
+    y: 507
+    width: 0
+    height: 0
+    xOffset: 0
+    yOffset: 0
+    xAdvance: 15
+    scale: 1
+  - id: 8230
+    x: 123
+    y: 5
+    width: 36
+    height: 9
+    xOffset: 4
+    yOffset: 7
+    xAdvance: 41
+    scale: 1
+  m_kerningInfo:
+    kerningPairs: []
+  m_kerningPair:
+    AscII_Left: 0
+    AscII_Right: 0
+    XadvanceOffset: 0
+  fallbackFontAssets: []
+  fontCreationSettings:
+    fontSourcePath:
+    fontSizingMode: 0
+    fontSize: 0
+    fontPadding: 0
+    fontPackingMode: 0
+    fontAtlasWidth: 0
+    fontAtlasHeight: 0
+    fontCharacterSet: 0
+    fontStyle: 0
+    fontStlyeModifier: 0
+    fontRenderMode: 0
+    fontKerning: 0
+  fontWeights:
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  normalStyle: 0
+  normalSpacingOffset: 0
+  boldStyle: 0.75
+  boldSpacing: 7
+  italicStyle: 35
+  tabSize: 10

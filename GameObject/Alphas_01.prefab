@@ -1,0 +1,800 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1889378589174153
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4361798955329296}
+  - component: {fileID: 114046157044443159}
+  m_Layer: 0
+  m_Name: Alphas_01
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4361798955329296
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1889378589174153}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114046157044443159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1889378589174153}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60f28a10f064b0573af11a2e931d98da, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  version: 3
+  materialIdsValid: 1
+  needMaterialInstance: 0
+  spriteDefinitions:
+  - name: Ventana_Textos_Personaje
+    boundsData:
+    - {x: 0, y: 1, z: 0}
+    - {x: 854, y: 460, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 871, y: 476, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -427, y: -229, z: 0}
+    - {x: 427, y: -229, z: 0}
+    - {x: -427, y: 231, z: 0}
+    - {x: 427, y: 231, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 9.765625E-07, y: 9.765625E-07}
+    - {x: 0.8339834, y: 9.765625E-07}
+    - {x: 9.765625E-07, y: 0.44921777}
+    - {x: 0.8339834, y: 0.44921777}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: 07d00559b72d5b5468ad14d69b372d80
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: icono_libro
+    boundsData:
+    - {x: -1, y: 0.5, z: 0}
+    - {x: 134, y: 109, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 146, y: 119, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -68, y: -54, z: 0}
+    - {x: 66, y: -54, z: 0}
+    - {x: -68, y: 55, z: 0}
+    - {x: 66, y: 55, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.7011728, y: 0.7519541}
+    - {x: 0.8320303, y: 0.7519541}
+    - {x: 0.7011728, y: 0.8583975}
+    - {x: 0.8320303, y: 0.8583975}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: db1da753d2bb60640b8829aea5447395
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: boton_cerrar
+    boundsData:
+    - {x: 0.4999981, y: -0.5000019, z: 0}
+    - {x: 117, y: 117, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 129, y: 129, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -58, y: -59, z: 0}
+    - {x: 58.999996, y: -59, z: 0}
+    - {x: -58, y: 57.999996, z: 0}
+    - {x: 58.999996, y: 57.999996, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.6738291, y: 0.44921973}
+    - {x: 0.788085, y: 0.44921973}
+    - {x: 0.6738291, y: 0.5634756}
+    - {x: 0.788085, y: 0.5634756}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: a23d51f9c43b8284ebaf8ee8e642fb1a
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: boton_derecha
+    boundsData:
+    - {x: -1.9073486E-06, y: -1.9073486E-06, z: 0}
+    - {x: 118, y: 118, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 129, y: 129, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -59, y: -59, z: 0}
+    - {x: 58.999996, y: -59, z: 0}
+    - {x: -59, y: 58.999996, z: 0}
+    - {x: 58.999996, y: 58.999996, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.8320322, y: 0.8027353}
+    - {x: 0.9472647, y: 0.8027353}
+    - {x: 0.8320322, y: 0.9179678}
+    - {x: 0.9472647, y: 0.9179678}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: f45b84d5110fd0a44b1e1cc5a0098ebb
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: boton_izquierda
+    boundsData:
+    - {x: -1.9073486E-06, y: -1.9073486E-06, z: 0}
+    - {x: 118, y: 118, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 129, y: 129, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -59, y: -59, z: 0}
+    - {x: 58.999996, y: -59, z: 0}
+    - {x: -59, y: 58.999996, z: 0}
+    - {x: 58.999996, y: 58.999996, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.7011728, y: 0.8583994}
+    - {x: 0.8164053, y: 0.8583994}
+    - {x: 0.7011728, y: 0.97363186}
+    - {x: 0.8164053, y: 0.97363186}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: e133f8c063aa8ec4d80de0eb7a6ee949
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: puerta abierta
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 296, y: 690, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 296, y: 690, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -148, y: -345, z: 0}
+    - {x: 148, y: -345, z: 0}
+    - {x: -148, y: 345, z: 0}
+    - {x: 148, y: 345, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 9.765625E-07, y: 0.44921973}
+    - {x: 9.765625E-07, y: 0.7382803}
+    - {x: 0.6738272, y: 0.44921973}
+    - {x: 0.6738272, y: 0.7382803}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 0.99999994, y: 0}
+    - {x: 0.99999994, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: eac796169944c114098f386340d7f68a
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: puerta mansion abierta
+    boundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 74, y: 207, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 74, y: 207, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -37, y: -104, z: 0}
+    - {x: 37, y: -104, z: 0}
+    - {x: -37, y: 103, z: 0}
+    - {x: 37, y: 103, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.8808603, y: 0.6005869}
+    - {x: 0.95312405, y: 0.6005869}
+    - {x: 0.8808603, y: 0.8027334}
+    - {x: 0.95312405, y: 0.8027334}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: db6138a26b4cded44813bdce0deff8f2
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: puerta abierta_comedor
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 137, y: 422, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 137, y: 422, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -68, y: -211, z: 0}
+    - {x: 69, y: -211, z: 0}
+    - {x: -68, y: 211, z: 0}
+    - {x: 69, y: 211, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.8339853, y: 9.765625E-07}
+    - {x: 0.9677725, y: 9.765625E-07}
+    - {x: 0.8339853, y: 0.4121084}
+    - {x: 0.9677725, y: 0.4121084}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: 8a3cec1fc8c5001498a367e653ce01ea
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: puerta derecha abierta
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 48, y: 348, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 48, y: 348, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -24, y: -174, z: 0}
+    - {x: 24, y: -174, z: 0}
+    - {x: -24, y: 174, z: 0}
+    - {x: 24, y: 174, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.8339853, y: 0.41211036}
+    - {x: 0.8808584, y: 0.41211036}
+    - {x: 0.8339853, y: 0.7519522}
+    - {x: 0.8808584, y: 0.7519522}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: 28ffab1c2599e29458843dc2005a37c6
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: puerta izquierda abierta
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 43, y: 353, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 43, y: 353, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -21, y: -177, z: 0}
+    - {x: 22, y: -177, z: 0}
+    - {x: -21, y: 176, z: 0}
+    - {x: 22, y: 176, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.95312595, y: 0.6005869}
+    - {x: 0.99511623, y: 0.6005869}
+    - {x: 0.95312595, y: 0.94531155}
+    - {x: 0.99511623, y: 0.94531155}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: 518185d5dea44d54889915c4a75ad318
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: puerta aseo abierta
+    boundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 83, y: 193, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: -0.5, z: 0}
+    - {x: 83, y: 193, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -41, y: -97, z: 0}
+    - {x: 42, y: -97, z: 0}
+    - {x: -41, y: 96, z: 0}
+    - {x: 42, y: 96, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.8808603, y: 0.41211036}
+    - {x: 0.9619131, y: 0.41211036}
+    - {x: 0.8808603, y: 0.600585}
+    - {x: 0.9619131, y: 0.600585}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: e433f8a98968af2419fb6681c771958a
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: puerta cobertizo abierta
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 45, y: 86, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 45, y: 86, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -22, y: -43, z: 0}
+    - {x: 23, y: -43, z: 0}
+    - {x: -22, y: 43, z: 0}
+    - {x: 23, y: 43, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.15625098, y: 0.94531345}
+    - {x: 0.15625098, y: 0.98925686}
+    - {x: 0.24023339, y: 0.94531345}
+    - {x: 0.24023339, y: 0.98925686}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: aec8d30d829ba3d4bb5ca28c1f8ea2e2
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: puerta abierta_cobertizo_grande
+    boundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 247, y: 472, z: 0}
+    untrimmedBoundsData:
+    - {x: 0.5, y: 0, z: 0}
+    - {x: 247, y: 472, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -123, y: -236, z: 0}
+    - {x: 124, y: -236, z: 0}
+    - {x: -123, y: 236, z: 0}
+    - {x: 124, y: 236, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.24023536, y: 0.7519541}
+    - {x: 0.24023536, y: 0.9931631}
+    - {x: 0.7011709, y: 0.7519541}
+    - {x: 0.7011709, y: 0.9931631}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: ef0509a2a67d4a8498ab05215e5e34ec
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: puerta exclavos abierta
+    boundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 40, y: 160, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: 0, z: 0}
+    - {x: 40, y: 160, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -20, y: -80, z: 0}
+    - {x: 20, y: -80, z: 0}
+    - {x: -20, y: 80, z: 0}
+    - {x: 20, y: 80, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 9.765625E-07, y: 0.94531345}
+    - {x: 9.765625E-07, y: 0.98437405}
+    - {x: 0.15624902, y: 0.94531345}
+    - {x: 0.15624902, y: 0.98437405}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: 4bbfc3e903032ff4a85c2d4b1062465e
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 1
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  - name: Llave_entrada_mansion
+    boundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 32, y: 15, z: 0}
+    untrimmedBoundsData:
+    - {x: 0, y: -0.5, z: 0}
+    - {x: 32, y: 15, z: 0}
+    texelSize: {x: 1, y: 1}
+    positions:
+    - {x: -16, y: -8, z: 0}
+    - {x: 16, y: -8, z: 0}
+    - {x: -16, y: 7, z: 0}
+    - {x: 16, y: 7, z: 0}
+    normals: []
+    tangents: []
+    uvs:
+    - {x: 0.9677744, y: 9.765625E-07}
+    - {x: 0.9990225, y: 9.765625E-07}
+    - {x: 0.9677744, y: 0.014647461}
+    - {x: 0.9990225, y: 0.014647461}
+    normalizedUvs:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    indices: 000000000300000001000000020000000300000000000000
+    material: {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+    materialId: 0
+    materialIndexData: 000000000000000006000000
+    sourceTextureGUID: d6839fcfb5b551741802e2ef8a9f230e
+    extractRegion: 0
+    regionX: 0
+    regionY: 0
+    regionW: 0
+    regionH: 0
+    flipped: 0
+    complexGeometry: 0
+    physicsEngine: 1
+    colliderType: 0
+    customColliders: []
+    colliderVertices: []
+    colliderIndicesFwd:
+    colliderIndicesBack:
+    colliderConvex: 0
+    colliderSmoothSphereCollisions: 0
+    polygonCollider2D: []
+    edgeCollider2D: []
+    attachPoints: []
+  premultipliedAlpha: 0
+  material: {fileID: 0}
+  materials:
+  - {fileID: 2100000, guid: 3817f5eec7e4ae545bfbf3ea8d5d7b19, type: 2}
+  textures:
+  - {fileID: 2800000, guid: d0327df96774d4a40a0eb9394dd67f3d, type: 3}
+  pngTextures: []
+  materialPngTextureId: 00000000
+  textureFilterMode: 1
+  textureMipMaps: 0
+  allowMultipleAtlases: 0
+  spriteCollectionGUID: 67dd589ad27753342b4038e3838ff1e2
+  spriteCollectionName: Alphas_01
+  assetName:
+  loadable: 0
+  invOrthoSize: 2
+  halfTargetHeight: 0.5
+  buildKey: 86782255
+  dataGuid: 2d438f094f7afd446be475167b015651
+  managedSpriteCollection: 0
+  hasPlatformData: 0
+  spriteCollectionPlatforms: []
+  spriteCollectionPlatformGUIDs: []
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1889378589174153}
+  m_IsPrefabParent: 1
